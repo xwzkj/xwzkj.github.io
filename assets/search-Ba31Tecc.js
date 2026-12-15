@@ -1,3 +1,22 @@
+var __defProp = Object.defineProperty;
+var __defProps = Object.defineProperties;
+var __getOwnPropDescs = Object.getOwnPropertyDescriptors;
+var __getOwnPropSymbols = Object.getOwnPropertySymbols;
+var __hasOwnProp = Object.prototype.hasOwnProperty;
+var __propIsEnum = Object.prototype.propertyIsEnumerable;
+var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
+var __spreadValues = (a, b) => {
+  for (var prop in b || (b = {}))
+    if (__hasOwnProp.call(b, prop))
+      __defNormalProp(a, prop, b[prop]);
+  if (__getOwnPropSymbols)
+    for (var prop of __getOwnPropSymbols(b)) {
+      if (__propIsEnum.call(b, prop))
+        __defNormalProp(a, prop, b[prop]);
+    }
+  return a;
+};
+var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
 var __async = (__this, __arguments, generator) => {
   return new Promise((resolve, reject) => {
     var fulfilled = (value) => {
@@ -18,63 +37,12 @@ var __async = (__this, __arguments, generator) => {
     step((generator = generator.apply(__this, __arguments)).next());
   });
 };
-import { c, a as cssrAnchorMetaName, i as isSymbol, r as render, N as NBaseIcon, b as NBaseClose, o as omit, f as flatten, d as resolveWrappedSlot, V as VResizeObserver, e as useCompitable, h as useMergedState, j as onFontsReady, k as getMargin, l as depx, m as call, n as usePlayStore, p as cloudsearch, q as error } from "./index-B7A6oDOs.js";
-import { m as musicList } from "./musicList-CAuXvYG4.js";
-import { i as itemCardList } from "./itemCardList-DiklbKx3.js";
-import { d as defineComponent, h, r as ref, K as useSsrAdapter, a6 as isObject, V as root, ao as derived, C as createInjectionKey, i as inject, aJ as throwError, M as mergeProps, G as Fragment, c as computed, ag as cB, al as cM, ah as c$1, ak as cE, am as cNotM, ap as useConfig, aq as useTheme, w as watch, z as onMounted, p as provide, q as toRef, ad as watchEffect, ay as createKey, ar as useThemeClass, I as withDirectives, an as TransitionGroup, av as cloneVNode, n as nextTick, at as vShow, aM as createElementBlock, aN as openBlock, aO as createBaseVNode, aP as createVNode, aV as toDisplayString, u as unref, aR as withCtx, f as isRef, aS as createBlock } from "./font-CKJR5mIm.js";
-import { _ as __unplugin_components_0 } from "./Spin-BYpztTF1.js";
-import "./Ellipsis-BU5lwEe2.js";
-const styles = c(".v-x-scroll", {
-  overflow: "auto",
-  scrollbarWidth: "none"
-}, [
-  c("&::-webkit-scrollbar", {
-    width: 0,
-    height: 0
-  })
-]);
-const VXScroll = defineComponent({
-  name: "XScroll",
-  props: {
-    disabled: Boolean,
-    onScroll: Function
-  },
-  setup() {
-    const selfRef = ref(null);
-    function handleWheel(e) {
-      const preventYWheel = e.currentTarget.offsetWidth < e.currentTarget.scrollWidth;
-      if (!preventYWheel || e.deltaY === 0)
-        return;
-      e.currentTarget.scrollLeft += e.deltaY + e.deltaX;
-      e.preventDefault();
-    }
-    const ssrAdapter = useSsrAdapter();
-    styles.mount({
-      id: "vueuc/x-scroll",
-      head: true,
-      anchorMetaName: cssrAnchorMetaName,
-      ssr: ssrAdapter
-    });
-    const exposedMethods = {
-      scrollTo(...args) {
-        var _a;
-        (_a = selfRef.value) === null || _a === void 0 ? void 0 : _a.scrollTo(...args);
-      }
-    };
-    return Object.assign({
-      selfRef,
-      handleWheel
-    }, exposedMethods);
-  },
-  render() {
-    return h("div", {
-      ref: "selfRef",
-      onScroll: this.onScroll,
-      onWheel: this.disabled ? void 0 : this.handleWheel,
-      class: "v-x-scroll"
-    }, this.$slots);
-  }
-});
+import { S as Spin_default } from "./Spin-Bk9S98sL.js";
+import { D as isObject, l as root, d as defineComponent, al as h, J as useSsrAdapter, r as ref, a as createBaseVNode, a4 as createTheme, $ as derived, a5 as createInjectionKey, o as openBlock, c as createElementBlock, at as normalizeStyle, K as inject, aI as throwError, ap as mergeProps, V as Fragment, T as createBlock, a0 as computed, a1 as cB, a2 as c$1, ag as cM, ah as cE, av as cNotM, aq as useTheme, ar as useConfig, a7 as watch, an as nextTick, e as onMounted, ac as watchEffect, as as useThemeClass, Z as cloneVNode, aA as createKey, aj as withDirectives, ax as vShow, aB as TransitionGroup, ai as provide, a3 as toRef, aX as toDisplayString, b as unref, f as createVNode, w as withCtx, aP as isRef } from "./font-CdyFGSr8.js";
+import { i as isSymbol, c as cssrAnchorMetaName, a as c, b as createVNodeCache, d as buttonLight, n as normalizeVNode, e as normalizeClass$1, I as Icon_default, r as render, C as Close_default, o as omit, f as ChevronRight_default, B as Button, h as flatten, V as VResizeObserver, j as useRtl, k as useMergedState, l as onFontsReady, m as useCompitable, p as normalizeSlots, q as resolveWrappedSlot, s as getMargin, t as call, v as usePlayStore, w as cloudsearch, x as error } from "./index-DRSw_6hT.js";
+import { m as musicList } from "./musicList-V5PbpSbM.js";
+import { i as itemCardList } from "./itemCardList-CCFOvqoy.js";
+import "./Ellipsis-DXh2BtG9.js";
 var reWhitespace = /\s/;
 function trimmedEndIndex(string) {
   var index = string.length;
@@ -211,25 +179,95 @@ function throttle(func, wait, options) {
     "trailing": trailing
   });
 }
-const AddIcon = defineComponent({
-  name: "Add",
+const styles = c(".v-x-scroll", {
+  overflow: "auto",
+  scrollbarWidth: "none"
+}, [
+  c("&::-webkit-scrollbar", {
+    width: 0,
+    height: 0
+  })
+]);
+const VXScroll = defineComponent({
+  name: "XScroll",
+  props: {
+    disabled: Boolean,
+    onScroll: Function
+  },
+  setup() {
+    const selfRef = ref(null);
+    function handleWheel(e) {
+      const preventYWheel = e.currentTarget.offsetWidth < e.currentTarget.scrollWidth;
+      if (!preventYWheel || e.deltaY === 0)
+        return;
+      e.currentTarget.scrollLeft += e.deltaY + e.deltaX;
+      e.preventDefault();
+    }
+    const ssrAdapter = useSsrAdapter();
+    styles.mount({
+      id: "vueuc/x-scroll",
+      head: true,
+      anchorMetaName: cssrAnchorMetaName,
+      ssr: ssrAdapter
+    });
+    const exposedMethods = {
+      scrollTo(...args) {
+        var _a;
+        (_a = selfRef.value) === null || _a === void 0 ? void 0 : _a.scrollTo(...args);
+      }
+    };
+    return Object.assign({
+      selfRef,
+      handleWheel
+    }, exposedMethods);
+  },
   render() {
-    return h("svg", {
-      width: "512",
-      height: "512",
-      viewBox: "0 0 512 512",
-      fill: "none",
-      xmlns: "http://www.w3.org/2000/svg"
-    }, h("path", {
-      d: "M256 112V400M400 256H112",
-      stroke: "currentColor",
-      "stroke-width": "32",
-      "stroke-linecap": "round",
-      "stroke-linejoin": "round"
-    }));
+    return h("div", {
+      ref: "selfRef",
+      onScroll: this.onScroll,
+      onWheel: this.disabled ? void 0 : this.handleWheel,
+      class: "v-x-scroll"
+    }, this.$slots);
   }
 });
-const sizeVariables = {
+var ChevronLeft_default = defineComponent({
+  name: "ChevronLeft",
+  render() {
+    return (() => {
+      const _cache = createVNodeCache("dfe229c2639b2082");
+      return _cache[0] || (_cache[0] = createBaseVNode("svg", {
+        viewBox: "0 0 16 16",
+        fill: "none",
+        xmlns: "http://www.w3.org/2000/svg"
+      }, [createBaseVNode("path", {
+        d: "M10.3536 3.14645C10.5488 3.34171 10.5488 3.65829 10.3536 3.85355L6.20711 8L10.3536 12.1464C10.5488 12.3417 10.5488 12.6583 10.3536 12.8536C10.1583 13.0488 9.84171 13.0488 9.64645 12.8536L5.14645 8.35355C4.95118 8.15829 4.95118 7.84171 5.14645 7.64645L9.64645 3.14645C9.84171 2.95118 10.1583 2.95118 10.3536 3.14645Z",
+        fill: "currentColor"
+      })], -1));
+    })();
+  }
+});
+var Add_default = defineComponent({
+  name: "Add",
+  render() {
+    return (() => {
+      const _cache = createVNodeCache("b30130fbba5c5b23");
+      return _cache[0] || (_cache[0] = createBaseVNode("svg", {
+        width: "512",
+        height: "512",
+        viewBox: "0 0 512 512",
+        fill: "none",
+        xmlns: "http://www.w3.org/2000/svg"
+      }, [createBaseVNode("path", {
+        d: "M256 112V400M400 256H112",
+        stroke: "currentColor",
+        "stroke-width": "32",
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round"
+      })], -1));
+    })();
+  }
+});
+var _common_default = {
   tabFontSizeSmall: "14px",
   tabFontSizeMedium: "14px",
   tabFontSizeLarge: "16px",
@@ -306,7 +344,7 @@ function self(vars) {
     fontSize,
     fontWeightStrong
   } = vars;
-  return Object.assign(Object.assign({}, sizeVariables), {
+  return __spreadProps(__spreadValues({}, _common_default), {
     colorSegment: tabColor,
     tabFontSizeCard: fontSize,
     tabTextColorLine: textColor1,
@@ -342,10 +380,14 @@ function self(vars) {
     fontWeightStrong
   });
 }
-const tabsLight = {
+const tabsLight = createTheme({
+  name: "Tabs",
   common: derived,
+  peers: {
+    Button: buttonLight
+  },
   self
-};
+});
 const tabsInjectionKey = createInjectionKey("n-tabs");
 const tabPaneProps = {
   tab: [String, Number, Object, Function],
@@ -366,7 +408,7 @@ const tabPaneProps = {
   /** @deprecated */
   label: [String, Number, Object, Function]
 };
-const __unplugin_components_1 = defineComponent({
+var TabPane_default = defineComponent({
   __TAB_PANE__: true,
   name: "TabPane",
   alias: ["TabPanel"],
@@ -374,9 +416,7 @@ const __unplugin_components_1 = defineComponent({
   slots: Object,
   setup(props) {
     const NTab = inject(tabsInjectionKey, null);
-    if (!NTab) {
-      throwError("tab-pane", "`n-tab-pane` must be placed inside `n-tabs`.");
-    }
+    if (!NTab) throwError("tab-pane", "`n-tab-pane` must be placed inside `n-tabs`.");
     return {
       style: NTab.paneStyleRef,
       class: NTab.paneClassRef,
@@ -384,18 +424,22 @@ const __unplugin_components_1 = defineComponent({
     };
   },
   render() {
-    return h("div", {
-      class: [`${this.mergedClsPrefix}-tab-pane`, this.class],
-      style: this.style
-    }, this.$slots);
+    return openBlock(), createElementBlock("div", {
+      class: normalizeClass$1([`${this.mergedClsPrefix}-tab-pane`, this.class]),
+      style: normalizeStyle(this.style)
+    }, [normalizeVNode(() => {
+      var _a, _b;
+      return (_b = (_a = this.$slots).default) == null ? void 0 : _b.call(_a);
+    })], 6);
   }
 });
-const tabProps = Object.assign({
+const _hoisted_1$1 = ["data-name", "data-disabled"];
+const tabProps = __spreadValues({
   internalLeftPadded: Boolean,
   internalAddable: Boolean,
   internalCreatedByPane: Boolean
 }, omit(tabPaneProps, ["displayDirective"]));
-const Tab = defineComponent({
+var Tab_default = defineComponent({
   __TAB__: true,
   inheritAttrs: false,
   name: "Tab",
@@ -453,15 +497,10 @@ const Tab = defineComponent({
           const {
             value: onBeforeLeave
           } = onBeforeLeaveRef;
-          if (!onBeforeLeave) {
-            activateTab(nameProp);
-          } else {
-            void Promise.resolve(onBeforeLeave(props.name, valueRef.value)).then((allowLeave) => {
-              if (allowLeave && tabChangeIdRef.id === id) {
-                activateTab(nameProp);
-              }
-            });
-          }
+          if (!onBeforeLeave) activateTab(nameProp);
+          else Promise.resolve(onBeforeLeave(props.name, valueRef.value)).then((allowLeave) => {
+            if (allowLeave && tabChangeIdRef.id === id) activateTab(nameProp);
+          });
         }
       }
     };
@@ -481,12 +520,13 @@ const Tab = defineComponent({
         default: defaultSlot
       }
     } = this;
-    const mergedTab = label !== null && label !== void 0 ? label : tab;
-    return h("div", {
-      class: `${clsPrefix}-tabs-tab-wrapper`
-    }, this.internalLeftPadded ? h("div", {
-      class: `${clsPrefix}-tabs-tab-pad`
-    }) : null, h("div", Object.assign({
+    const mergedTab = label != null ? label : tab;
+    return openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${clsPrefix}-tabs-tab-wrapper`)
+    }, [this.internalLeftPadded ? (openBlock(), createElementBlock("div", {
+      key: 0,
+      class: normalizeClass$1(`${clsPrefix}-tabs-tab-pad`)
+    }, null, 2)) : normalizeVNode(() => null), (openBlock(), createElementBlock("div", mergeProps({
       key: name,
       "data-name": name,
       "data-disabled": disabled ? true : void 0
@@ -495,23 +535,36 @@ const Tab = defineComponent({
       onClick: trigger === "click" ? this.activateTab : void 0,
       onMouseenter: trigger === "hover" ? this.activateTab : void 0,
       style: internalAddable ? this.addStyle : this.style
-    }, this.internalCreatedByPane ? this.tabProps || {} : this.$attrs)), h("span", {
-      class: `${clsPrefix}-tabs-tab__label`
-    }, internalAddable ? h(Fragment, null, h("div", {
-      class: `${clsPrefix}-tabs-tab__height-placeholder`
-    }, " "), h(NBaseIcon, {
+    }, this.internalCreatedByPane ? this.tabProps || {} : this.$attrs)), [createBaseVNode("span", {
+      class: normalizeClass$1(`${clsPrefix}-tabs-tab__label`)
+    }, [internalAddable ? (openBlock(), createElementBlock(Fragment, {
+      key: 0
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-tabs-tab__height-placeholder`)
+    }, " ", 2), (openBlock(), createBlock(Icon_default, {
       clsPrefix
     }, {
-      default: () => h(AddIcon, null)
-    })) : defaultSlot ? defaultSlot() : typeof mergedTab === "object" ? mergedTab : render(mergedTab !== null && mergedTab !== void 0 ? mergedTab : name)), mergedClosable && this.type === "card" ? h(NBaseClose, {
+      default: () => (openBlock(), createBlock(Add_default))
+    }, 1032, ["clsPrefix"]))], 64)) : (openBlock(), createElementBlock(Fragment, {
+      key: 1
+    }, [defaultSlot ? (openBlock(), createElementBlock(Fragment, {
+      key: 0
+    }, [normalizeVNode(() => defaultSlot())], 64)) : (openBlock(), createElementBlock(Fragment, {
+      key: 1
+    }, [typeof mergedTab === "object" ? (openBlock(), createElementBlock(Fragment, {
+      key: 0
+    }, [normalizeVNode(() => mergedTab)], 64)) : (openBlock(), createElementBlock(Fragment, {
+      key: 1
+    }, [normalizeVNode(() => render(mergedTab != null ? mergedTab : name))], 64))], 64))], 64))], 2), mergedClosable && this.type === "card" ? (openBlock(), createBlock(Close_default, {
+      key: 0,
       clsPrefix,
-      class: `${clsPrefix}-tabs-tab__close`,
+      class: normalizeClass$1(`${clsPrefix}-tabs-tab__close`),
       onClick: this.handleClose,
       disabled
-    }) : null));
+    }, null, 8, ["clsPrefix", "class", "onClick", "disabled"])) : normalizeVNode(() => null)], 16, _hoisted_1$1))], 2);
   }
 });
-const style = cB("tabs", `
+var index_cssr_default = cB("tabs", `
  box-sizing: border-box;
  width: 100%;
  display: flex;
@@ -519,7 +572,13 @@ const style = cB("tabs", `
  transition:
  background-color .3s var(--n-bezier),
  border-color .3s var(--n-bezier);
-`, [cM("segment-type", [cB("tabs-rail", [c$1("&.transition-disabled", [cB("tabs-capsule", `
+`, [c$1("&.transition-disabled", [cB("tabs-tab", `
+ transition: none !important;
+ `), cB("tabs-nav-scroll-content", `
+ transition: none !important;
+ `), cB("tabs-tab-pad", `
+ transition: none !important;
+ `)]), cM("segment-type", [cB("tabs-rail", [c$1("&.transition-disabled", [cB("tabs-capsule", `
  transition: none;
  `)])])]), cM("top", [cB("tab-pane", `
  padding: var(--n-pane-padding-top) var(--n-pane-padding-right) var(--n-pane-padding-bottom) var(--n-pane-padding-left);
@@ -561,6 +620,8 @@ const style = cB("tabs", `
  `, [cB("tabs-capsule", `
  border-radius: var(--n-tab-border-radius);
  position: absolute;
+ left: 0;
+ top: 0;
  pointer-events: none;
  background-color: var(--n-tab-color-segment);
  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, .08);
@@ -598,7 +659,7 @@ const style = cB("tabs", `
  `, [cE("prefix, suffix", `
  display: flex;
  align-items: center;
- `), cE("prefix", "padding-right: 16px;"), cE("suffix", "padding-left: 16px;")]), cM("top, bottom", [cB("tabs-nav-scroll-wrapper", [c$1("&::before", `
+ `), cE("prefix", "padding-right: 16px;"), cE("suffix", "padding-left: 16px;")]), cM("top, bottom", [c$1(">", [cB("tabs-nav", [cB("tabs-nav-scroll-wrapper", [c$1("&::before", `
  top: 0;
  bottom: 0;
  left: 0;
@@ -612,9 +673,9 @@ const style = cB("tabs", `
  box-shadow: inset 10px 0 8px -8px rgba(0, 0, 0, .12);
  `)]), cM("shadow-end", [c$1("&::after", `
  box-shadow: inset -10px 0 8px -8px rgba(0, 0, 0, .12);
- `)])])]), cM("left, right", [cB("tabs-nav-scroll-content", `
+ `)])])])])]), cM("left, right", [cB("tabs-nav-scroll-content", `
  flex-direction: column;
- `), cB("tabs-nav-scroll-wrapper", [c$1("&::before", `
+ `), c$1(">", [cB("tabs-nav", [cB("tabs-nav-scroll-wrapper", [c$1("&::before", `
  top: 0;
  left: 0;
  right: 0;
@@ -628,7 +689,7 @@ const style = cB("tabs", `
  box-shadow: inset 0 10px 8px -8px rgba(0, 0, 0, .12);
  `)]), cM("shadow-end", [c$1("&::after", `
  box-shadow: inset 0 -10px 8px -8px rgba(0, 0, 0, .12);
- `)])])]), cB("tabs-nav-scroll-wrapper", `
+ `)])])])])]), cB("tabs-nav-scroll-wrapper", `
  flex: 1;
  position: relative;
  overflow: hidden;
@@ -647,7 +708,9 @@ const style = cB("tabs", `
  content: "";
  position: absolute;
  z-index: 1;
- `)]), cB("tabs-nav-scroll-content", `
+ `), c$1("&.transition-disabled", [c$1("&::before, &::after", `
+ transition: none;
+ `)])]), cB("tabs-nav-scroll-content", `
  display: flex;
  position: relative;
  min-width: 100%;
@@ -681,7 +744,7 @@ const style = cB("tabs", `
  `, [cM("disabled", {
   cursor: "not-allowed"
 }), cE("close", `
- margin-left: 6px;
+ margin-inline-start: 6px;
  transition:
  background-color .3s var(--n-bezier),
  color .3s var(--n-bezier);
@@ -751,7 +814,11 @@ const style = cB("tabs", `
  font-weight: var(--n-tab-font-weight-active);
  `), cM("disabled", {
   color: "var(--n-tab-text-color-disabled)"
-})])]), cB("tabs-nav", [cM("line-type", [cM("top", [cE("prefix, suffix", `
+})])]), cB("tabs-nav", [cE("prefix, suffix", `
+ border-color: var(--n-tab-border-color);
+ `), cB("tabs-nav-scroll-content", `
+ border-color: var(--n-tab-border-color);
+ `), cM("line-type", [cM("top", [cE("prefix, suffix", `
  border-bottom: 1px solid var(--n-tab-border-color);
  `), cB("tabs-nav-scroll-content", `
  border-bottom: 1px solid var(--n-tab-border-color);
@@ -809,7 +876,7 @@ const style = cB("tabs", `
  font-size: var(--n-tab-font-size);
  `), cNotM("disabled", [c$1("&:hover", `
  color: var(--n-tab-text-color-hover);
- `)])]), cM("closable", "padding-right: 8px;"), cM("active", `
+ `)])]), cM("closable", "padding-inline-end: 8px;"), cM("active", `
  background-color: #0000;
  font-weight: var(--n-tab-font-weight-active);
  color: var(--n-tab-text-color-active);
@@ -868,8 +935,83 @@ const style = cB("tabs", `
  border-top: 1px solid var(--n-tab-border-color);
  `), cB("tabs-pad", `
  border-top: 1px solid var(--n-tab-border-color);
- `)])])])]);
-const tabsProps = Object.assign(Object.assign({}, useTheme.props), {
+ `)])])]), cB("tabs-scroll-button", [cM("start", `
+ padding-left: 10px;
+ padding-right: 6px;
+ `), cM("end", `
+ padding-right: 10px;
+ padding-left: 6px;
+ `), cM("up", `
+ padding-bottom: 10px;
+ `), cM("down", `
+ padding-top: 10px;
+ `)])]);
+var TabsButton_default = defineComponent({
+  name: "TabsButton",
+  props: {
+    type: {
+      type: String,
+      default: "next"
+    },
+    mergedClsPrefix: {
+      type: String,
+      required: true
+    },
+    vertical: Boolean,
+    disabled: Boolean,
+    rtl: Boolean,
+    theme: Object,
+    themeOverrides: Object,
+    onClick: Function
+  },
+  setup(props) {
+    const handleClick = () => {
+      var _a;
+      if (!props.disabled) (_a = props.onClick) == null ? void 0 : _a.call(props, props.type);
+    };
+    return {
+      handleClick
+    };
+  },
+  render() {
+    const {
+      mergedClsPrefix,
+      disabled,
+      type,
+      vertical,
+      rtl,
+      theme,
+      themeOverrides,
+      handleClick
+    } = this;
+    const isNext = type === "next";
+    const showRightIcon = vertical ? isNext : rtl ? !isNext : isNext;
+    return openBlock(), createBlock(Button, {
+      text: true,
+      disabled,
+      size: "small",
+      theme,
+      themeOverrides,
+      onClick: handleClick,
+      class: normalizeClass$1([`${mergedClsPrefix}-tabs-scroll-button`, !vertical && type === "prev" && `${mergedClsPrefix}-tabs-scroll-button--start`, !vertical && type === "next" && `${mergedClsPrefix}-tabs-scroll-button--end`, vertical && type === "prev" && `${mergedClsPrefix}-tabs-scroll-button--up`, vertical && type === "next" && `${mergedClsPrefix}-tabs-scroll-button--down`])
+    }, {
+      icon: () => (openBlock(), createBlock(Icon_default, {
+        clsPrefix: mergedClsPrefix,
+        style: normalizeStyle(vertical ? {
+          transform: "rotate(90deg)"
+        } : void 0)
+      }, {
+        default: () => showRightIcon ? (openBlock(), createBlock(ChevronRight_default, {
+          key: 1
+        })) : (openBlock(), createBlock(ChevronLeft_default, {
+          key: 2
+        }))
+      }, 1032, ["clsPrefix", "style"]))
+    }, 1032, ["disabled", "theme", "themeOverrides", "onClick", "class"]);
+  }
+});
+const throttle$1 = throttle;
+const tabsProps = __spreadProps(__spreadValues({}, useTheme.props), {
   value: [String, Number],
   defaultValue: [String, Number],
   trigger: {
@@ -882,10 +1024,7 @@ const tabsProps = Object.assign(Object.assign({}, useTheme.props), {
   },
   closable: Boolean,
   justifyContent: String,
-  size: {
-    type: String,
-    default: "medium"
-  },
+  size: String,
   placement: {
     type: String,
     default: "top"
@@ -910,12 +1049,13 @@ const tabsProps = Object.assign(Object.assign({}, useTheme.props), {
   "onUpdate:value": [Function, Array],
   onUpdateValue: [Function, Array],
   onClose: [Function, Array],
-  // deprecated
   labelSize: String,
   activeName: [String, Number],
-  onActiveNameChange: [Function, Array]
+  onActiveNameChange: [Function, Array],
+  showScrollButton: Boolean,
+  centerActiveTab: Boolean
 });
-const __unplugin_components_2 = defineComponent({
+var Tabs_default = defineComponent({
   name: "Tabs",
   props: tabsProps,
   slots: Object,
@@ -925,10 +1065,22 @@ const __unplugin_components_2 = defineComponent({
     var _a, _b, _c, _d;
     const {
       mergedClsPrefixRef,
-      inlineThemeDisabled
+      inlineThemeDisabled,
+      mergedComponentPropsRef,
+      mergedRtlRef
     } = useConfig(props);
-    const themeRef = useTheme("Tabs", "-tabs", style, tabsLight, props, mergedClsPrefixRef);
+    const rtlEnabledRef = useRtl("Tabs", mergedRtlRef, mergedClsPrefixRef);
+    const mergedPlacementRef = computed(() => {
+      const {
+        placement
+      } = props;
+      if (placement === "start") return (rtlEnabledRef == null ? void 0 : rtlEnabledRef.value) ? "right" : "left";
+      if (placement === "end") return (rtlEnabledRef == null ? void 0 : rtlEnabledRef.value) ? "left" : "right";
+      return placement;
+    });
+    const themeRef = useTheme("Tabs", "-tabs", index_cssr_default, tabsLight, props, mergedClsPrefixRef);
     const tabsElRef = ref(null);
+    const selfElRef = ref(null);
     const barElRef = ref(null);
     const scrollWrapperElRef = ref(null);
     const addTabInstRef = ref(null);
@@ -937,8 +1089,15 @@ const __unplugin_components_2 = defineComponent({
     const startReachedRef = ref(true);
     const endReachedRef = ref(true);
     const compitableSizeRef = useCompitable(props, ["labelSize", "size"]);
+    const mergedSizeRef = computed(() => {
+      var _a2, _b2;
+      if (compitableSizeRef.value) return compitableSizeRef.value;
+      const configSize = (_b2 = (_a2 = mergedComponentPropsRef == null ? void 0 : mergedComponentPropsRef.value) == null ? void 0 : _a2.Tabs) == null ? void 0 : _b2.size;
+      if (configSize) return configSize;
+      return "medium";
+    });
     const compitableValueRef = useCompitable(props, ["activeName", "value"]);
-    const uncontrolledValueRef = ref((_b = (_a = compitableValueRef.value) !== null && _a !== void 0 ? _a : props.defaultValue) !== null && _b !== void 0 ? _b : slots.default ? (_d = (_c = flatten(slots.default())[0]) === null || _c === void 0 ? void 0 : _c.props) === null || _d === void 0 ? void 0 : _d.name : null);
+    const uncontrolledValueRef = ref((_d = (_a = compitableValueRef.value) != null ? _a : props.defaultValue) != null ? _d : slots.default ? (_c = (_b = flatten(slots.default())[0]) == null ? void 0 : _b.props) == null ? void 0 : _c.name : null);
     const mergedValueRef = useMergedState(compitableValueRef, uncontrolledValueRef);
     const tabChangeIdRef = {
       id: 0
@@ -953,7 +1112,9 @@ const __unplugin_components_2 = defineComponent({
     watch(mergedValueRef, () => {
       tabChangeIdRef.id = 0;
       updateCurrentBarStyle();
-      updateCurrentScrollPosition();
+      nextTick(() => {
+        updateCurrentScrollPosition();
+      });
     });
     function getCurrentEl() {
       var _a2;
@@ -961,8 +1122,7 @@ const __unplugin_components_2 = defineComponent({
         value
       } = mergedValueRef;
       if (value === null) return null;
-      const tabEl = (_a2 = tabsElRef.value) === null || _a2 === void 0 ? void 0 : _a2.querySelector(`[data-name="${value}"]`);
-      return tabEl;
+      return (_a2 = tabsElRef.value) == null ? void 0 : _a2.querySelector(`[data-name="${value}"]`);
     }
     function updateBarStyle(tabEl) {
       if (props.type === "card") return;
@@ -974,14 +1134,11 @@ const __unplugin_components_2 = defineComponent({
       if (tabEl) {
         const disabledClassName = `${mergedClsPrefixRef.value}-tabs-bar--disabled`;
         const {
-          barWidth,
-          placement
+          barWidth
         } = props;
-        if (tabEl.dataset.disabled === "true") {
-          barEl.classList.add(disabledClassName);
-        } else {
-          barEl.classList.remove(disabledClassName);
-        }
+        const placement = mergedPlacementRef.value;
+        if (tabEl.dataset.disabled === "true") barEl.classList.add(disabledClassName);
+        else barEl.classList.remove(disabledClassName);
         if (["top", "bottom"].includes(placement)) {
           clearBarStyle(["top", "maxHeight", "height"]);
           if (typeof barWidth === "number" && tabEl.offsetWidth >= barWidth) {
@@ -993,10 +1150,8 @@ const __unplugin_components_2 = defineComponent({
             barEl.style.maxWidth = `${tabEl.offsetWidth}px`;
           }
           barEl.style.width = "8192px";
-          if (barIsHide) {
-            barEl.style.transition = "none";
-          }
-          void barEl.offsetWidth;
+          if (barIsHide) barEl.style.transition = "none";
+          barEl.offsetWidth;
           if (barIsHide) {
             barEl.style.transition = "";
             barEl.style.opacity = "1";
@@ -1012,10 +1167,8 @@ const __unplugin_components_2 = defineComponent({
             barEl.style.maxHeight = `${tabEl.offsetHeight}px`;
           }
           barEl.style.height = "8192px";
-          if (barIsHide) {
-            barEl.style.transition = "none";
-          }
-          void barEl.offsetHeight;
+          if (barIsHide) barEl.style.transition = "none";
+          barEl.offsetHeight;
           if (barIsHide) {
             barEl.style.transition = "";
             barEl.style.opacity = "1";
@@ -1036,45 +1189,43 @@ const __unplugin_components_2 = defineComponent({
         value: barEl
       } = barElRef;
       if (!barEl) return;
-      for (const prop of styleProps) {
-        barEl.style[prop] = "";
-      }
+      for (const prop of styleProps) barEl.style[prop] = "";
     }
     function updateCurrentBarStyle() {
       if (props.type === "card") return;
       const tabEl = getCurrentEl();
-      if (tabEl) {
-        updateBarStyle(tabEl);
-      } else {
-        hideBarStyle();
-      }
+      if (tabEl) updateBarStyle(tabEl);
+      else hideBarStyle();
+    }
+    function scrollToElement(scrollContainer, targetElement, isHorizontal, centerActiveTab) {
+      const containerRect = scrollContainer.getBoundingClientRect();
+      const targetRect = targetElement.getBoundingClientRect();
+      const start = isHorizontal ? "left" : "top";
+      const end = isHorizontal ? "right" : "bottom";
+      let delta = 0;
+      if (centerActiveTab) delta = (targetRect[start] + targetRect[end]) / 2 - (containerRect[start] + containerRect[end]) / 2;
+      else if (targetRect[start] < containerRect[start]) delta = targetRect[start] - containerRect[start];
+      else if (targetRect[end] > containerRect[end]) delta = targetRect[end] - containerRect[end];
+      if (delta !== 0) scrollContainer.scrollBy({
+        [start]: delta,
+        behavior: "smooth"
+      });
     }
     function updateCurrentScrollPosition() {
       var _a2;
-      const scrollWrapperEl = (_a2 = xScrollInstRef.value) === null || _a2 === void 0 ? void 0 : _a2.$el;
-      if (!scrollWrapperEl) return;
+      const isHorizontal = ["top", "bottom"].includes(mergedPlacementRef.value);
       const tabEl = getCurrentEl();
       if (!tabEl) return;
-      const {
-        scrollLeft: scrollWrapperElScrollLeft,
-        offsetWidth: scrollWrapperElOffsetWidth
-      } = scrollWrapperEl;
-      const {
-        offsetLeft: tabElOffsetLeft,
-        offsetWidth: tabElOffsetWidth
-      } = tabEl;
-      if (scrollWrapperElScrollLeft > tabElOffsetLeft) {
-        scrollWrapperEl.scrollTo({
-          top: 0,
-          left: tabElOffsetLeft,
-          behavior: "smooth"
-        });
-      } else if (tabElOffsetLeft + tabElOffsetWidth > scrollWrapperElScrollLeft + scrollWrapperElOffsetWidth) {
-        scrollWrapperEl.scrollTo({
-          top: 0,
-          left: tabElOffsetLeft + tabElOffsetWidth - scrollWrapperElOffsetWidth,
-          behavior: "smooth"
-        });
+      if (isHorizontal) {
+        const scrollWrapperEl = (_a2 = xScrollInstRef.value) == null ? void 0 : _a2.$el;
+        if (!scrollWrapperEl) return;
+        scrollToElement(scrollWrapperEl, tabEl, isHorizontal, props.centerActiveTab);
+      } else {
+        const {
+          value: yScrollInst
+        } = yScrollElRef;
+        if (!yScrollInst) return;
+        scrollToElement(yScrollInst, tabEl, isHorizontal, props.centerActiveTab);
       }
     }
     const tabsPaneWrapperRef = ref(null);
@@ -1089,9 +1240,8 @@ const __unplugin_components_2 = defineComponent({
           tabsPaneWrapperEl.style.height = fromHeightPx;
           tabsPaneWrapperEl.style.maxHeight = fromHeightPx;
         };
-        if (!hangingTransition) {
-          hangingTransition = applyFromStyle;
-        } else {
+        if (!hangingTransition) hangingTransition = applyFromStyle;
+        else {
           applyFromStyle();
           hangingTransition();
           hangingTransition = null;
@@ -1103,13 +1253,12 @@ const __unplugin_components_2 = defineComponent({
       if (tabsPaneWrapperEl) {
         const targetHeight = el.getBoundingClientRect().height;
         const applyTargetStyle = () => {
-          void document.body.offsetHeight;
+          document.body.offsetHeight;
           tabsPaneWrapperEl.style.maxHeight = `${targetHeight}px`;
           tabsPaneWrapperEl.style.height = `${Math.max(fromHeight, targetHeight)}px`;
         };
-        if (!hangingTransition) {
-          hangingTransition = applyTargetStyle;
-        } else {
+        if (!hangingTransition) hangingTransition = applyTargetStyle;
+        else {
           hangingTransition();
           hangingTransition = null;
           applyTargetStyle();
@@ -1124,19 +1273,14 @@ const __unplugin_components_2 = defineComponent({
         const {
           paneWrapperStyle
         } = props;
-        if (typeof paneWrapperStyle === "string") {
-          tabsPaneWrapperEl.style.cssText = paneWrapperStyle;
-        } else if (paneWrapperStyle) {
+        if (typeof paneWrapperStyle === "string") tabsPaneWrapperEl.style.cssText = paneWrapperStyle;
+        else if (paneWrapperStyle) {
           const {
             maxHeight,
             height
           } = paneWrapperStyle;
-          if (maxHeight !== void 0) {
-            tabsPaneWrapperEl.style.maxHeight = maxHeight;
-          }
-          if (height !== void 0) {
-            tabsPaneWrapperEl.style.height = height;
-          }
+          if (maxHeight !== void 0) tabsPaneWrapperEl.style.maxHeight = maxHeight;
+          if (height !== void 0) tabsPaneWrapperEl.style.height = height;
         }
       }
     }
@@ -1148,9 +1292,7 @@ const __unplugin_components_2 = defineComponent({
       const currentValue = mergedValueRef.value;
       let dir = "next";
       for (const name of renderNameListRef.value) {
-        if (name === currentValue) {
-          break;
-        }
+        if (name === currentValue) break;
         if (name === panelName) {
           dir = "prev";
           break;
@@ -1165,9 +1307,7 @@ const __unplugin_components_2 = defineComponent({
         onUpdateValue,
         "onUpdate:value": _onUpdateValue
       } = props;
-      if (onActiveNameChange) {
-        call(onActiveNameChange, panelName);
-      }
+      if (onActiveNameChange) call(onActiveNameChange, panelName);
       if (onUpdateValue) call(onUpdateValue, panelName);
       if (_onUpdateValue) call(_onUpdateValue, panelName);
       uncontrolledValueRef.value = panelName;
@@ -1178,11 +1318,42 @@ const __unplugin_components_2 = defineComponent({
       } = props;
       if (onClose) call(onClose, panelName);
     }
+    function handleButtonClick(type) {
+      if (["top", "bottom"].includes(mergedPlacementRef.value)) {
+        const {
+          value: xScrollInst
+        } = xScrollInstRef;
+        if (!xScrollInst) return;
+        const el = xScrollInst.$el;
+        if (!el) return;
+        const offsetWidth = el.offsetWidth;
+        const rtl = !!(rtlEnabledRef == null ? void 0 : rtlEnabledRef.value);
+        const delta = type === "next" ? offsetWidth : -offsetWidth;
+        el.scrollBy({
+          left: rtl ? -delta : delta,
+          behavior: "smooth"
+        });
+      } else {
+        const {
+          value: yScrollInst
+        } = yScrollElRef;
+        if (!yScrollInst) return;
+        const offsetHeight = yScrollInst.offsetHeight;
+        const top = type === "next" ? yScrollInst.scrollTop + offsetHeight : yScrollInst.scrollTop - offsetHeight;
+        yScrollInst.scrollTo({
+          top,
+          left: 0,
+          behavior: "smooth"
+        });
+      }
+    }
+    let firstTimeUpdatePosition = true;
     function updateBarPositionInstantly() {
       const {
         value: barEl
       } = barElRef;
       if (!barEl) return;
+      if (firstTimeUpdatePosition) firstTimeUpdatePosition = false;
       const disableTransitionClassName = "transition-disabled";
       barEl.classList.add(disableTransitionClassName);
       updateCurrentBarStyle();
@@ -1199,65 +1370,68 @@ const __unplugin_components_2 = defineComponent({
       if (activeTabEl && segmentCapsuleElRef.value) {
         segmentCapsuleElRef.value.style.width = `${activeTabEl.offsetWidth}px`;
         segmentCapsuleElRef.value.style.height = `${activeTabEl.offsetHeight}px`;
-        segmentCapsuleElRef.value.style.transform = `translateX(${activeTabEl.offsetLeft - depx(getComputedStyle(tabsEl).paddingLeft)}px)`;
-        if (transitionDisabled) {
-          void segmentCapsuleElRef.value.offsetWidth;
-        }
+        segmentCapsuleElRef.value.style.transform = `translate(${activeTabEl.offsetLeft}px, ${activeTabEl.offsetTop}px)`;
+        if (transitionDisabled) segmentCapsuleElRef.value.offsetWidth;
       }
-      if (transitionDisabled) {
-        tabsEl.classList.remove("transition-disabled");
-      }
+      if (transitionDisabled) tabsEl.classList.remove("transition-disabled");
     }
     watch([mergedValueRef], () => {
-      if (props.type === "segment") {
-        void nextTick(() => {
-          updateSegmentPosition({
-            transitionDisabled: false
-          });
+      if (props.type === "segment") nextTick(() => {
+        updateSegmentPosition({
+          transitionDisabled: false
         });
-      }
+      });
     });
     onMounted(() => {
-      if (props.type === "segment") {
-        updateSegmentPosition({
-          transitionDisabled: true
-        });
-      }
+      if (props.type === "segment") updateSegmentPosition({
+        transitionDisabled: true
+      });
     });
     let memorizedWidth = 0;
     function _handleNavResize(entry) {
-      var _b2;
-      if (entry.contentRect.width === 0 && entry.contentRect.height === 0) {
-        return;
-      }
-      if (memorizedWidth === entry.contentRect.width) {
-        return;
-      }
+      var _a2;
+      if (entry.contentRect.width === 0 && entry.contentRect.height === 0) return;
+      if (memorizedWidth === entry.contentRect.width) return;
       memorizedWidth = entry.contentRect.width;
       const {
         type
       } = props;
       if (type === "line" || type === "bar") {
-        {
-          updateBarPositionInstantly();
-        }
+        if (firstTimeUpdatePosition || ((_a2 = props.justifyContent) == null ? void 0 : _a2.startsWith("space"))) updateBarPositionInstantly();
       }
-      if (type !== "segment") {
-        const {
-          placement
-        } = props;
-        deriveScrollShadow((placement === "top" || placement === "bottom" ? (_b2 = xScrollInstRef.value) === null || _b2 === void 0 ? void 0 : _b2.$el : yScrollElRef.value) || null);
-      }
+      if (type !== "segment") deriveScrollShadow(getScrollEl());
     }
-    const handleNavResize = throttle(_handleNavResize, 64);
+    const handleNavResize = throttle$1(_handleNavResize, 64);
+    function updateIndicatorPositionInstantly() {
+      const {
+        type
+      } = props;
+      if (type === "line" || type === "bar") updateBarPositionInstantly();
+      else if (type === "segment") updateSegmentPosition({
+        transitionDisabled: true
+      });
+    }
     watch([() => props.justifyContent, () => props.size], () => {
-      void nextTick(() => {
-        const {
-          type
-        } = props;
-        if (type === "line" || type === "bar") {
-          updateBarPositionInstantly();
-        }
+      nextTick(() => {
+        if (props.type === "line" || props.type === "bar") updateBarPositionInstantly();
+      });
+    });
+    watch([mergedPlacementRef, () => rtlEnabledRef == null ? void 0 : rtlEnabledRef.value], () => {
+      nextTick(() => {
+        updateIndicatorPositionInstantly();
+        deriveScrollShadow(getScrollEl(), {
+          instantly: true
+        });
+      });
+    });
+    watch(() => props.type, () => {
+      nextTick(() => {
+        const selfEl = selfElRef.value;
+        if (!selfEl) return;
+        selfEl.classList.add("transition-disabled");
+        updateIndicatorPositionInstantly();
+        selfEl.offsetWidth;
+        selfEl.classList.remove("transition-disabled");
       });
     });
     const addTabFixedRef = ref(false);
@@ -1272,79 +1446,69 @@ const __unplugin_components_2 = defineComponent({
       } = entry;
       const containerWidth = target.parentElement.parentElement.offsetWidth;
       const containerHeight = target.parentElement.parentElement.offsetHeight;
-      const {
-        placement
-      } = props;
+      const placement = mergedPlacementRef.value;
       if (!addTabFixedRef.value) {
         if (placement === "top" || placement === "bottom") {
-          if (containerWidth < width) {
-            addTabFixedRef.value = true;
-          }
-        } else {
-          if (containerHeight < height) {
-            addTabFixedRef.value = true;
-          }
-        }
+          if (containerWidth < width) addTabFixedRef.value = true;
+        } else if (containerHeight < height) addTabFixedRef.value = true;
       } else {
         const {
           value: addTabInst
         } = addTabInstRef;
         if (!addTabInst) return;
         if (placement === "top" || placement === "bottom") {
-          if (containerWidth - width > addTabInst.$el.offsetWidth) {
-            addTabFixedRef.value = false;
-          }
-        } else {
-          if (containerHeight - height > addTabInst.$el.offsetHeight) {
-            addTabFixedRef.value = false;
-          }
-        }
+          if (containerWidth - width > addTabInst.$el.offsetWidth) addTabFixedRef.value = false;
+        } else if (containerHeight - height > addTabInst.$el.offsetHeight) addTabFixedRef.value = false;
       }
-      deriveScrollShadow(((_a2 = xScrollInstRef.value) === null || _a2 === void 0 ? void 0 : _a2.$el) || null);
+      deriveScrollShadow(((_a2 = xScrollInstRef.value) == null ? void 0 : _a2.$el) || null);
     }
-    const handleTabsResize = throttle(_handleTabsResize, 64);
+    const handleTabsResize = throttle$1(_handleTabsResize, 64);
     function handleAdd() {
       const {
         onAdd
       } = props;
       if (onAdd) onAdd();
-      void nextTick(() => {
-        const currentEl = getCurrentEl();
-        const {
-          value: xScrollInst
-        } = xScrollInstRef;
-        if (!currentEl || !xScrollInst) return;
-        xScrollInst.scrollTo({
-          left: currentEl.offsetLeft,
-          top: 0,
-          behavior: "smooth"
-        });
-      });
     }
-    function deriveScrollShadow(el) {
+    const isOverflowRef = ref(false);
+    function getScrollEl() {
+      var _a2;
+      const placement = mergedPlacementRef.value;
+      return (placement === "top" || placement === "bottom" ? (_a2 = xScrollInstRef.value) == null ? void 0 : _a2.$el : yScrollElRef.value) || null;
+    }
+    function deriveScrollShadow(el, options = {
+      instantly: false
+    }) {
       if (!el) return;
-      const {
-        placement
-      } = props;
+      const wrapperEl = options.instantly ? scrollWrapperElRef.value : null;
+      if (wrapperEl) wrapperEl.classList.add("transition-disabled");
+      const SCROLL_POSITION_EPSILON = 1;
+      const placement = mergedPlacementRef.value;
       if (placement === "top" || placement === "bottom") {
         const {
           scrollLeft,
           scrollWidth,
           offsetWidth
         } = el;
-        startReachedRef.value = scrollLeft <= 0;
-        endReachedRef.value = scrollLeft + offsetWidth >= scrollWidth;
+        const scrolled = Math.abs(scrollLeft);
+        startReachedRef.value = scrolled <= SCROLL_POSITION_EPSILON;
+        endReachedRef.value = scrolled + offsetWidth >= scrollWidth - SCROLL_POSITION_EPSILON;
+        isOverflowRef.value = offsetWidth < scrollWidth - SCROLL_POSITION_EPSILON;
       } else {
         const {
           scrollTop,
           scrollHeight,
           offsetHeight
         } = el;
-        startReachedRef.value = scrollTop <= 0;
-        endReachedRef.value = scrollTop + offsetHeight >= scrollHeight;
+        startReachedRef.value = scrollTop <= SCROLL_POSITION_EPSILON;
+        endReachedRef.value = scrollTop + offsetHeight >= scrollHeight - SCROLL_POSITION_EPSILON;
+        isOverflowRef.value = offsetHeight < scrollHeight - SCROLL_POSITION_EPSILON;
+      }
+      if (wrapperEl) {
+        wrapperEl.offsetWidth;
+        wrapperEl.classList.remove("transition-disabled");
       }
     }
-    const handleScroll = throttle((e) => {
+    const handleScroll = throttle$1((e) => {
       deriveScrollShadow(e.target);
     }, 64);
     provide(tabsInjectionKey, {
@@ -1379,20 +1543,17 @@ const __unplugin_components_2 = defineComponent({
       } = mergedClsPrefixRef;
       const shadowStartClass = `${clsPrefix}-tabs-nav-scroll-wrapper--shadow-start`;
       const shadowEndClass = `${clsPrefix}-tabs-nav-scroll-wrapper--shadow-end`;
-      if (startReachedRef.value) {
-        el.classList.remove(shadowStartClass);
-      } else {
-        el.classList.add(shadowStartClass);
-      }
-      if (endReachedRef.value) {
-        el.classList.remove(shadowEndClass);
-      } else {
-        el.classList.add(shadowEndClass);
-      }
+      if (startReachedRef.value) el.classList.remove(shadowStartClass);
+      else el.classList.add(shadowStartClass);
+      if (endReachedRef.value) el.classList.remove(shadowEndClass);
+      else el.classList.add(shadowEndClass);
     });
     const exposedMethods = {
       syncBarPosition: () => {
         updateCurrentBarStyle();
+      },
+      scrollToCurrentTab: () => {
+        updateCurrentScrollPosition();
       }
     };
     const handleSegmentResize = () => {
@@ -1403,17 +1564,16 @@ const __unplugin_components_2 = defineComponent({
     const cssVarsRef = computed(() => {
       const {
         value: size
-      } = compitableSizeRef;
+      } = mergedSizeRef;
       const {
         type
       } = props;
-      const typeSuffix = {
+      const sizeType = `${size}${{
         card: "Card",
         bar: "Bar",
         line: "Line",
         segment: "Segment"
-      }[type];
-      const sizeType = `${size}${typeSuffix}`;
+      }[type]}`;
       const {
         self: {
           barColor,
@@ -1485,15 +1645,16 @@ const __unplugin_components_2 = defineComponent({
       };
     });
     const themeClassHandle = inlineThemeDisabled ? useThemeClass("tabs", computed(() => {
-      return `${compitableSizeRef.value[0]}${props.type[0]}`;
+      return `${mergedSizeRef.value[0]}${props.type[0]}`;
     }), cssVarsRef, props) : void 0;
-    return Object.assign({
+    return __spreadValues({
       mergedClsPrefix: mergedClsPrefixRef,
       mergedValue: mergedValueRef,
       renderedNames: /* @__PURE__ */ new Set(),
       segmentCapsuleElRef,
       tabsPaneWrapperRef,
       tabsElRef,
+      selfElRef,
       barElRef,
       addTabInstRef,
       xScrollInstRef,
@@ -1501,11 +1662,11 @@ const __unplugin_components_2 = defineComponent({
       addTabFixed: addTabFixedRef,
       tabWrapperStyle: tabWrapperStyleRef,
       handleNavResize,
-      mergedSize: compitableSizeRef,
+      mergedSize: mergedSizeRef,
       handleScroll,
       handleTabsResize,
       cssVars: inlineThemeDisabled ? void 0 : cssVarsRef,
-      themeClass: themeClassHandle === null || themeClassHandle === void 0 ? void 0 : themeClassHandle.themeClass,
+      themeClass: themeClassHandle == null ? void 0 : themeClassHandle.themeClass,
       animationDirection: animationDirectionRef,
       renderNameListRef,
       yScrollElRef,
@@ -1513,14 +1674,21 @@ const __unplugin_components_2 = defineComponent({
       onAnimationBeforeLeave,
       onAnimationEnter,
       onAnimationAfterEnter,
-      onRender: themeClassHandle === null || themeClassHandle === void 0 ? void 0 : themeClassHandle.onRender
+      onRender: themeClassHandle == null ? void 0 : themeClassHandle.onRender,
+      startReachedRef,
+      endReachedRef,
+      isOverflow: isOverflowRef,
+      handleButtonClick,
+      mergedTheme: themeRef,
+      rtlEnabled: rtlEnabledRef,
+      mergedPlacement: mergedPlacementRef
     }, exposedMethods);
   },
   render() {
     const {
       mergedClsPrefix,
       type,
-      placement,
+      mergedPlacement: placement,
       addTabFixed,
       addable,
       mergedSize,
@@ -1528,13 +1696,20 @@ const __unplugin_components_2 = defineComponent({
       onRender,
       paneWrapperClass,
       paneWrapperStyle,
+      startReachedRef,
+      endReachedRef,
+      isOverflow,
+      showScrollButton,
+      handleButtonClick,
+      mergedTheme,
+      rtlEnabled,
       $slots: {
         default: defaultSlot,
         prefix: prefixSlot,
         suffix: suffixSlot
       }
     } = this;
-    onRender === null || onRender === void 0 ? void 0 : onRender();
+    onRender == null ? void 0 : onRender();
     const tabPaneChildren = defaultSlot ? flatten(defaultSlot()).filter((v) => {
       return v.type.__TAB_PANE__ === true;
     }) : [];
@@ -1547,119 +1722,149 @@ const __unplugin_components_2 = defineComponent({
     const mergedJustifyContent = !isCard && !isSegment && this.justifyContent;
     renderNameListRef.value = [];
     const scrollContent = () => {
-      const tabs = h("div", {
-        style: this.tabWrapperStyle,
-        class: `${mergedClsPrefix}-tabs-wrapper`
-      }, mergedJustifyContent ? null : h("div", {
-        class: `${mergedClsPrefix}-tabs-scroll-padding`,
-        style: placement === "top" || placement === "bottom" ? {
+      const tabs = (openBlock(), createElementBlock("div", {
+        style: normalizeStyle(this.tabWrapperStyle),
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-wrapper`)
+      }, [mergedJustifyContent ? normalizeVNode(() => null) : (openBlock(), createElementBlock("div", {
+        key: 1,
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-scroll-padding`),
+        style: normalizeStyle(placement === "top" || placement === "bottom" ? {
           width: `${this.tabsPadding}px`
         } : {
           height: `${this.tabsPadding}px`
-        }
-      }), showPane ? tabPaneChildren.map((tabPaneVNode, index) => {
+        })
+      }, null, 6)), showPane ? (openBlock(), createElementBlock(Fragment, {
+        key: 2
+      }, [normalizeVNode(() => tabPaneChildren.map((tabPaneVNode, index) => {
         renderNameListRef.value.push(tabPaneVNode.props.name);
-        return justifyTabDynamicProps(h(Tab, Object.assign({}, tabPaneVNode.props, {
+        return justifyTabDynamicProps((openBlock(), createBlock(Tab_default, mergeProps(tabPaneVNode.props, {
           internalCreatedByPane: true,
           internalLeftPadded: index !== 0 && (!mergedJustifyContent || mergedJustifyContent === "center" || mergedJustifyContent === "start" || mergedJustifyContent === "end")
-        }), tabPaneVNode.children ? {
+        }), normalizeSlots(tabPaneVNode.children ? {
           default: tabPaneVNode.children.tab
-        } : void 0));
-      }) : tabChildren.map((tabVNode, index) => {
+        } : void 0), 1040, ["internalLeftPadded"])));
+      }))], 64)) : (openBlock(), createElementBlock(Fragment, {
+        key: 3
+      }, [normalizeVNode(() => tabChildren.map((tabVNode, index) => {
         renderNameListRef.value.push(tabVNode.props.name);
-        if (index !== 0 && !mergedJustifyContent) {
-          return justifyTabDynamicProps(createLeftPaddedTabVNode(tabVNode));
-        } else {
-          return justifyTabDynamicProps(tabVNode);
-        }
-      }), !addTabFixed && addable && isCard ? createAddTag(addable, (showPane ? tabPaneChildren.length : tabChildren.length) !== 0) : null, mergedJustifyContent ? null : h("div", {
-        class: `${mergedClsPrefix}-tabs-scroll-padding`,
-        style: {
+        if (index !== 0 && !mergedJustifyContent) return justifyTabDynamicProps(createLeftPaddedTabVNode(tabVNode));
+        else return justifyTabDynamicProps(tabVNode);
+      }))], 64)), !addTabFixed && addable && isCard ? (openBlock(), createElementBlock(Fragment, {
+        key: 4
+      }, [normalizeVNode(() => createAddTag(addable, (showPane ? tabPaneChildren.length : tabChildren.length) !== 0))], 64)) : normalizeVNode(() => null), mergedJustifyContent ? normalizeVNode(() => null) : (openBlock(), createElementBlock("div", {
+        key: 7,
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-scroll-padding`),
+        style: normalizeStyle({
           width: `${this.tabsPadding}px`
-        }
-      }));
-      return h("div", {
+        })
+      }, null, 6)), isCard ? normalizeVNode(() => null) : (openBlock(), createElementBlock("div", {
+        key: 9,
+        ref: "barElRef",
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-bar`)
+      }, null, 2))], 6));
+      return openBlock(), createElementBlock("div", {
         ref: "tabsElRef",
-        class: `${mergedClsPrefix}-tabs-nav-scroll-content`
-      }, isCard && addable ? h(VResizeObserver, {
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-nav-scroll-content`)
+      }, [isCard && addable ? (openBlock(), createBlock(VResizeObserver, {
+        key: 0,
         onResize: this.handleTabsResize
       }, {
         default: () => tabs
-      }) : tabs, isCard ? h("div", {
-        class: `${mergedClsPrefix}-tabs-pad`
-      }) : null, isCard ? null : h("div", {
-        ref: "barElRef",
-        class: `${mergedClsPrefix}-tabs-bar`
-      }));
+      }, 1032, ["onResize"])) : (openBlock(), createElementBlock(Fragment, {
+        key: 1
+      }, [normalizeVNode(() => tabs)], 64)), isCard ? (openBlock(), createElementBlock("div", {
+        key: 2,
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-pad`)
+      }, null, 2)) : normalizeVNode(() => null)], 2);
     };
     const resolvedPlacement = isSegment ? "top" : placement;
-    return h("div", {
-      class: [`${mergedClsPrefix}-tabs`, this.themeClass, `${mergedClsPrefix}-tabs--${type}-type`, `${mergedClsPrefix}-tabs--${mergedSize}-size`, mergedJustifyContent && `${mergedClsPrefix}-tabs--flex`, `${mergedClsPrefix}-tabs--${resolvedPlacement}`],
-      style: this.cssVars
-    }, h("div", {
-      class: [
-        // the class should be applied here since it's possible
-        // to make tabs nested in tabs, style may influence each
-        // other. adding a class will make it easy to write the
-        // style.
-        `${mergedClsPrefix}-tabs-nav--${type}-type`,
-        `${mergedClsPrefix}-tabs-nav--${resolvedPlacement}`,
-        `${mergedClsPrefix}-tabs-nav`
-      ]
-    }, resolveWrappedSlot(prefixSlot, (children) => children && h("div", {
-      class: `${mergedClsPrefix}-tabs-nav__prefix`
-    }, children)), isSegment ? h(VResizeObserver, {
+    return openBlock(), createElementBlock("div", {
+      ref: "selfElRef",
+      class: normalizeClass$1([`${mergedClsPrefix}-tabs`, this.themeClass, `${mergedClsPrefix}-tabs--${type}-type`, `${mergedClsPrefix}-tabs--${mergedSize}-size`, mergedJustifyContent && `${mergedClsPrefix}-tabs--flex`, `${mergedClsPrefix}-tabs--${resolvedPlacement}`, rtlEnabled && `${mergedClsPrefix}-tabs--rtl`]),
+      style: normalizeStyle(this.cssVars)
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1([`${mergedClsPrefix}-tabs-nav--${type}-type`, `${mergedClsPrefix}-tabs-nav--${resolvedPlacement}`, `${mergedClsPrefix}-tabs-nav`])
+    }, [normalizeVNode(() => resolveWrappedSlot(prefixSlot, (children) => children && (openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${mergedClsPrefix}-tabs-nav__prefix`)
+    }, [normalizeVNode(() => children)], 2)))), isSegment ? (openBlock(), createBlock(VResizeObserver, {
+      key: 0,
       onResize: this.handleSegmentResize
     }, {
-      default: () => h("div", {
-        class: `${mergedClsPrefix}-tabs-rail`,
+      default: () => (openBlock(), createElementBlock("div", {
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-rail`),
         ref: "tabsElRef"
-      }, h("div", {
-        class: `${mergedClsPrefix}-tabs-capsule`,
+      }, [createBaseVNode("div", {
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-capsule`),
         ref: "segmentCapsuleElRef"
-      }, h("div", {
-        class: `${mergedClsPrefix}-tabs-wrapper`
-      }, h("div", {
-        class: `${mergedClsPrefix}-tabs-tab`
-      }))), showPane ? tabPaneChildren.map((tabPaneVNode, index) => {
+      }, [createBaseVNode("div", {
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-wrapper`)
+      }, [createBaseVNode("div", {
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-tab`)
+      }, null, 2)], 2)], 2), showPane ? (openBlock(), createElementBlock(Fragment, {
+        key: 0
+      }, [normalizeVNode(() => tabPaneChildren.map((tabPaneVNode, index) => {
         renderNameListRef.value.push(tabPaneVNode.props.name);
-        return h(Tab, Object.assign({}, tabPaneVNode.props, {
+        return openBlock(), createBlock(Tab_default, mergeProps(tabPaneVNode.props, {
           internalCreatedByPane: true,
           internalLeftPadded: index !== 0
-        }), tabPaneVNode.children ? {
+        }), normalizeSlots(tabPaneVNode.children ? {
           default: tabPaneVNode.children.tab
-        } : void 0);
-      }) : tabChildren.map((tabVNode, index) => {
+        } : void 0), 1040, ["internalLeftPadded"]);
+      }))], 64)) : (openBlock(), createElementBlock(Fragment, {
+        key: 1
+      }, [normalizeVNode(() => tabChildren.map((tabVNode, index) => {
         renderNameListRef.value.push(tabVNode.props.name);
-        if (index === 0) {
-          return tabVNode;
-        } else {
-          return createLeftPaddedTabVNode(tabVNode);
-        }
-      }))
-    }) : h(VResizeObserver, {
+        if (index === 0) return tabVNode;
+        else return createLeftPaddedTabVNode(tabVNode);
+      }))], 64))], 2))
+    }, 1032, ["onResize"])) : (openBlock(), createElementBlock(Fragment, {
+      key: 1
+    }, [normalizeVNode(() => showScrollButton && isOverflow && (openBlock(), createBlock(TabsButton_default, {
+      mergedClsPrefix,
+      type: "prev",
+      vertical: resolvedPlacement === "left" || resolvedPlacement === "right",
+      disabled: startReachedRef,
+      rtl: !!rtlEnabled,
+      theme: mergedTheme.peers.Button,
+      themeOverrides: mergedTheme.peerOverrides.Button,
+      onClick: handleButtonClick
+    }, null, 8, ["mergedClsPrefix", "vertical", "disabled", "rtl", "theme", "themeOverrides", "onClick"]))), (openBlock(), createBlock(VResizeObserver, {
       onResize: this.handleNavResize
     }, {
-      default: () => h("div", {
-        class: `${mergedClsPrefix}-tabs-nav-scroll-wrapper`,
+      default: () => (openBlock(), createElementBlock("div", {
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-nav-scroll-wrapper`),
         ref: "scrollWrapperElRef"
-      }, ["top", "bottom"].includes(resolvedPlacement) ? h(VXScroll, {
+      }, [["top", "bottom"].includes(resolvedPlacement) ? (openBlock(), createBlock(VXScroll, {
+        key: 0,
         ref: "xScrollInstRef",
         onScroll: this.handleScroll
       }, {
         default: scrollContent
-      }) : h("div", {
-        class: `${mergedClsPrefix}-tabs-nav-y-scroll`,
+      }, 1032, ["onScroll"])) : (openBlock(), createElementBlock("div", {
+        key: 1,
+        class: normalizeClass$1(`${mergedClsPrefix}-tabs-nav-y-scroll`),
         onScroll: this.handleScroll,
         ref: "yScrollElRef"
-      }, scrollContent()))
-    }), addTabFixed && addable && isCard ? createAddTag(addable, true) : null, resolveWrappedSlot(suffixSlot, (children) => children && h("div", {
-      class: `${mergedClsPrefix}-tabs-nav__suffix`
-    }, children))), showPane && (this.animated && (resolvedPlacement === "top" || resolvedPlacement === "bottom") ? h("div", {
+      }, [normalizeVNode(() => scrollContent())], 42, ["onScroll"]))], 2))
+    }, 1032, ["onResize"])), normalizeVNode(() => showScrollButton && isOverflow && (openBlock(), createBlock(TabsButton_default, {
+      mergedClsPrefix,
+      type: "next",
+      vertical: resolvedPlacement === "left" || resolvedPlacement === "right",
+      disabled: endReachedRef,
+      rtl: !!rtlEnabled,
+      theme: mergedTheme.peers.Button,
+      themeOverrides: mergedTheme.peerOverrides.Button,
+      onClick: handleButtonClick
+    }, null, 8, ["mergedClsPrefix", "vertical", "disabled", "rtl", "theme", "themeOverrides", "onClick"])))], 64)), addTabFixed && addable && isCard ? (openBlock(), createElementBlock(Fragment, {
+      key: 2
+    }, [normalizeVNode(() => createAddTag(addable, true))], 64)) : normalizeVNode(() => null), normalizeVNode(() => resolveWrappedSlot(suffixSlot, (children) => children && (openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${mergedClsPrefix}-tabs-nav__suffix`)
+    }, [normalizeVNode(() => children)], 2))))], 2), normalizeVNode(() => showPane && (this.animated && (resolvedPlacement === "top" || resolvedPlacement === "bottom") ? (openBlock(), createElementBlock("div", {
+      key: 1,
       ref: "tabsPaneWrapperRef",
-      style: paneWrapperStyle,
-      class: [`${mergedClsPrefix}-tabs-pane-wrapper`, paneWrapperClass]
-    }, filterMapTabPanes(tabPaneChildren, this.mergedValue, this.renderedNames, this.onAnimationBeforeLeave, this.onAnimationEnter, this.onAnimationAfterEnter, this.animationDirection)) : filterMapTabPanes(tabPaneChildren, this.mergedValue, this.renderedNames)));
+      style: normalizeStyle(paneWrapperStyle),
+      class: normalizeClass$1([`${mergedClsPrefix}-tabs-pane-wrapper`, paneWrapperClass])
+    }, [normalizeVNode(() => filterMapTabPanes(tabPaneChildren, this.mergedValue, this.renderedNames, this.onAnimationBeforeLeave, this.onAnimationEnter, this.onAnimationAfterEnter, this.animationDirection))], 6)) : filterMapTabPanes(tabPaneChildren, this.mergedValue, this.renderedNames)))], 6);
   }
 });
 function filterMapTabPanes(tabPaneVNodes, value, renderedNames, onBeforeLeave, onEnter, onAfterEnter, animationDirection) {
@@ -1672,31 +1877,25 @@ function filterMapTabPanes(tabPaneVNodes, value, renderedNames, onBeforeLeave, o
     } = vNode.props;
     const matchDisplayDirective = (directive) => displayDirective === directive || _displayDirective === directive;
     const show = value === name;
-    if (vNode.key !== void 0) {
-      vNode.key = name;
-    }
+    if (vNode.key !== void 0) vNode.key = name;
     if (show || matchDisplayDirective("show") || matchDisplayDirective("show:lazy") && renderedNames.has(name)) {
-      if (!renderedNames.has(name)) {
-        renderedNames.add(name);
-      }
+      if (!renderedNames.has(name)) renderedNames.add(name);
       const useVShow = !matchDisplayDirective("if");
       children.push(useVShow ? withDirectives(vNode, [[vShow, show]]) : vNode);
     }
   });
-  if (!animationDirection) {
-    return children;
-  }
-  return h(TransitionGroup, {
+  if (!animationDirection) return children;
+  return openBlock(), createBlock(TransitionGroup, {
     name: `${animationDirection}-transition`,
     onBeforeLeave,
     onEnter,
     onAfterEnter
   }, {
     default: () => children
-  });
+  }, 1032, ["name", "onBeforeLeave", "onEnter", "onAfterEnter"]);
 }
 function createAddTag(addable, internalLeftPadded) {
-  return h(Tab, {
+  return openBlock(), createBlock(Tab_default, {
     ref: "addTabInstRef",
     key: "__addable",
     name: "__addable",
@@ -1704,27 +1903,20 @@ function createAddTag(addable, internalLeftPadded) {
     internalAddable: true,
     internalLeftPadded,
     disabled: typeof addable === "object" && addable.disabled
-  });
+  }, null, 8, ["internalLeftPadded", "disabled"]);
 }
 function createLeftPaddedTabVNode(tabVNode) {
   const modifiedVNode = cloneVNode(tabVNode);
-  if (modifiedVNode.props) {
-    modifiedVNode.props.internalLeftPadded = true;
-  } else {
-    modifiedVNode.props = {
-      internalLeftPadded: true
-    };
-  }
+  if (modifiedVNode.props) modifiedVNode.props.internalLeftPadded = true;
+  else modifiedVNode.props = {
+    internalLeftPadded: true
+  };
   return modifiedVNode;
 }
 function justifyTabDynamicProps(tabVNode) {
   if (Array.isArray(tabVNode.dynamicProps)) {
-    if (!tabVNode.dynamicProps.includes("internalLeftPadded")) {
-      tabVNode.dynamicProps.push("internalLeftPadded");
-    }
-  } else {
-    tabVNode.dynamicProps = ["internalLeftPadded"];
-  }
+    if (!tabVNode.dynamicProps.includes("internalLeftPadded")) tabVNode.dynamicProps.push("internalLeftPadded");
+  } else tabVNode.dynamicProps = ["internalLeftPadded"];
   return tabVNode;
 }
 const _hoisted_1 = { class: "h-100%" };
@@ -1778,9 +1970,9 @@ const _sfc_main = {
       });
     }
     return (_ctx, _cache) => {
-      const _component_n_spin = __unplugin_components_0;
-      const _component_n_tab_pane = __unplugin_components_1;
-      const _component_n_tabs = __unplugin_components_2;
+      const _component_n_spin = Spin_default;
+      const _component_n_tab_pane = TabPane_default;
+      const _component_n_tabs = Tabs_default;
       return openBlock(), createElementBlock("div", _hoisted_1, [
         createBaseVNode("div", _hoisted_2, "“" + toDisplayString(unref(props).keyword) + "” 的搜索结果：", 1),
         createVNode(_component_n_tabs, {

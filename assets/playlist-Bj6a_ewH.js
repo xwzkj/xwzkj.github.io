@@ -18,11 +18,11 @@ var __async = (__this, __arguments, generator) => {
     step((generator = generator.apply(__this, __arguments)).next());
   });
 };
-import { K as defineStore, L as songDetail, M as parseDetailToList, O as useSettingStore, P as pinia, Q as songUrlV1, R as downloadFile, n as usePlayStore, S as recommendSongs, T as playlistDetail, D as Button, U as __unplugin_components_0$1 } from "./index-B7A6oDOs.js";
-import { m as musicList } from "./musicList-CAuXvYG4.js";
-import { aQ as _export_sfc, r as ref, w as watch, z as onMounted, aM as createElementBlock, aN as openBlock, aT as createCommentVNode, u as unref, aO as createBaseVNode, aV as toDisplayString, G as Fragment, aX as renderList, aP as createVNode, aR as withCtx, aS as createBlock, F as createTextVNode } from "./font-CKJR5mIm.js";
-import { _ as __unplugin_components_1 } from "./Ellipsis-BU5lwEe2.js";
-import { _ as __unplugin_components_0 } from "./Spin-BYpztTF1.js";
+import { S as defineStore, T as songDetail, U as parseDetailToList, W as useSettingStore, X as pinia, Y as songUrlV1, Z as downloadFile, v as usePlayStore, _ as recommendSongs, $ as playlistDetail, B as Button, a0 as Tag_default } from "./index-DRSw_6hT.js";
+import { E as Ellipsis_default } from "./Ellipsis-DXh2BtG9.js";
+import { S as Spin_default } from "./Spin-Bk9S98sL.js";
+import { m as musicList } from "./musicList-V5PbpSbM.js";
+import { aV as _export_sfc, a7 as watch, e as onMounted, o as openBlock, c as createElementBlock, b as unref, a as createBaseVNode, aW as createCommentVNode, aX as toDisplayString, V as Fragment, aY as renderList, f as createVNode, w as withCtx, aa as createTextVNode, r as ref, T as createBlock } from "./font-CdyFGSr8.js";
 const useDownloadStore = defineStore("download", {
   state: () => ({
     list: [],
@@ -174,10 +174,10 @@ const _sfc_main = {
       });
     }
     return (_ctx, _cache) => {
-      const _component_n_tag = __unplugin_components_0$1;
-      const _component_n_ellipsis = __unplugin_components_1;
+      const _component_n_tag = Tag_default;
+      const _component_n_ellipsis = Ellipsis_default;
       const _component_n_button = Button;
-      const _component_n_spin = __unplugin_components_0;
+      const _component_n_spin = Spin_default;
       return openBlock(), createElementBlock("div", null, [
         unref(result).tracks && !unref(loading) ? (openBlock(), createElementBlock("div", _hoisted_1, [
           createBaseVNode("div", _hoisted_2, [

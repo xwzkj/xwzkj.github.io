@@ -5,7 +5,7 @@
     margin: 1rem;
     border-radius: 2rem;
     /* background: v-bind('usrAvaColor'); */
-    background: var(--76884758);
+    background: var(--v76884758);
 }
 .account-user-avatar-box[data-v-cc6a4665] {
     width: 10rem;

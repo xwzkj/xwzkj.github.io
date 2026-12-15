@@ -1,3 +1,23 @@
+var __defProp = Object.defineProperty;
+var __defProps = Object.defineProperties;
+var __getOwnPropDescs = Object.getOwnPropertyDescriptors;
+var __getOwnPropSymbols = Object.getOwnPropertySymbols;
+var __hasOwnProp = Object.prototype.hasOwnProperty;
+var __propIsEnum = Object.prototype.propertyIsEnumerable;
+var __pow = Math.pow;
+var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
+var __spreadValues = (a, b) => {
+  for (var prop in b || (b = {}))
+    if (__hasOwnProp.call(b, prop))
+      __defNormalProp(a, prop, b[prop]);
+  if (__getOwnPropSymbols)
+    for (var prop of __getOwnPropSymbols(b)) {
+      if (__propIsEnum.call(b, prop))
+        __defNormalProp(a, prop, b[prop]);
+    }
+  return a;
+};
+var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
 var __async = (__this, __arguments, generator) => {
   return new Promise((resolve, reject) => {
     var fulfilled = (value) => {
@@ -18,9 +38,9 @@ var __async = (__this, __arguments, generator) => {
     step((generator = generator.apply(__this, __arguments)).next());
   });
 };
-import { ag as cB, ah as c, ak as cE, d as defineComponent, h, ap as useConfig, aG as createTheme, ao as derived, b4 as hsva, b5 as toHslaString, b6 as hsv2hsl, b7 as toRgbaString, b8 as hsv2rgb, b9 as toHexaString, ba as hsla, bb as toHsvaString, bc as hsl2hsv, bd as hsl2rgb, be as rgba, bf as rgb2hsv, bg as rgb2hsl, r as ref, c as computed, C as createInjectionKey, i as inject, ad as watchEffect, bh as toHexString, bi as toHslString, bj as toRgbString, bk as toHsvString, N as warn, al as cM, ai as Transition, I as withDirectives, aq as useTheme, p as provide, q as toRef, w as watch, ay as createKey, ar as useThemeClass, n as nextTick, m as markRaw, aM as createElementBlock, aN as openBlock, aO as createBaseVNode, aQ as _export_sfc, aP as createVNode, aR as withCtx, L as renderSlot, aS as createBlock, aT as createCommentVNode, u as unref, f as isRef, aH as NIcon, z as onMounted, at as vShow, F as createTextVNode, aV as toDisplayString } from "./font-CKJR5mIm.js";
-import { a2 as useStyle, a3 as buttonLight, a4 as inputLight, a5 as on, a6 as off, C as __unplugin_components_0$1, a7 as fadeInScaleUpTransition, a8 as Binder, a9 as VTarget, aa as VFollower, ab as useAdjustedTo, ac as clickoutside, ad as useFormItem, ae as useLocale, h as useMergedState, af as isMounted, ag as getPreciseEventTarget, m as call, D as Button, _ as __unplugin_components_5, O as useSettingStore, u as useUserStore, w as useThemeStore, ah as __unplugin_components_4, ai as __unplugin_components_5$1, A as success, q as error } from "./index-B7A6oDOs.js";
-const style$1 = cB("input-group", `
+import { n as normalizeVNode, e as normalizeClass$1, a8 as useStyle, d as buttonLight, a9 as inputLight, aa as on, ab as off, G as Input_default, ac as fadeInScaleUpTransition, ad as useAdjustedTo, ae as VTarget, af as mergeEventHandlers, ag as resolveWrappedSlotWithProps, ah as keep, ai as VFollower, aj as normalizeSlot, ak as Binder, al as useFormItem, am as useLocale, k as useMergedState, an as getPreciseEventTarget, ao as isMounted, t as call, b as createVNodeCache, B as Button, ap as clickoutside, F as Card_default, W as useSettingStore, u as useUserStore, D as useThemeStore, aq as Dropdown_default, ar as Slider_default, J as success, x as error } from "./index-DRSw_6hT.js";
+import { a1 as cB, a2 as c, ah as cE, d as defineComponent, o as openBlock, c as createElementBlock, ar as useConfig, a4 as createTheme, $ as derived, b3 as hsva, b4 as toHslaString, b5 as hsv2hsl, b6 as toRgbaString, b7 as hsv2rgb, b8 as toHexaString, b9 as hsla, ba as toHsvaString, bb as hsl2hsv, bc as hsl2rgb, bd as rgba, be as rgb2hsv, bf as rgb2hsl, a as createBaseVNode, at as normalizeStyle, a0 as computed, r as ref, a5 as createInjectionKey, T as createBlock, K as inject, ac as watchEffect, f as createVNode, bg as toHexString, bh as toHslString, bi as toRgbString, bj as toHsvString, ab as warn, V as Fragment, ag as cM, aq as useTheme, ap as mergeProps, a3 as toRef, a7 as watch, as as useThemeClass, an as nextTick, au as Transition, aj as withDirectives, aA as createKey, ai as provide, m as markRaw, aV as _export_sfc, w as withCtx, ao as renderSlot, b as unref, aP as isRef, aW as createCommentVNode, N as NIcon, e as onMounted, ax as vShow, aa as createTextVNode, aX as toDisplayString } from "./font-CdyFGSr8.js";
+var input_group_cssr_default = cB("input-group", `
  display: inline-flex;
  width: 100%;
  flex-wrap: nowrap;
@@ -77,14 +97,14 @@ const style$1 = cB("input-group", `
  border-bottom-left-radius: 0!important;
  `)])])])])])]);
 const inputGroupProps = {};
-const NInputGroup = defineComponent({
+var InputGroup_default = defineComponent({
   name: "InputGroup",
   props: inputGroupProps,
   setup(props) {
     const {
       mergedClsPrefixRef
     } = useConfig(props);
-    useStyle("-input-group", style$1, mergedClsPrefixRef);
+    useStyle("-input-group", input_group_cssr_default, mergedClsPrefixRef);
     return {
       mergedClsPrefix: mergedClsPrefixRef
     };
@@ -93,9 +113,12 @@ const NInputGroup = defineComponent({
     const {
       mergedClsPrefix
     } = this;
-    return h("div", {
-      class: `${mergedClsPrefix}-input-group`
-    }, this.$slots);
+    return openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${mergedClsPrefix}-input-group`)
+    }, [normalizeVNode(() => {
+      var _a, _b;
+      return (_b = (_a = this.$slots).default) == null ? void 0 : _b.call(_a);
+    })], 2);
   }
 });
 function self(vars) {
@@ -140,8 +163,7 @@ const colorPickerLight = createTheme({
   self
 });
 function deriveDefaultValue(modes, showAlpha) {
-  const mode = modes[0];
-  switch (mode) {
+  switch (modes[0]) {
     case "hex":
       return showAlpha ? "#000000FF" : "#000000";
     case "rgb":
@@ -160,6 +182,24 @@ function getModeFromValue(color) {
   if (color.includes("hsl")) return "hsl";
   if (color.includes("hsv")) return "hsv";
   return null;
+}
+function getWCAGContrast(hsla2, contrastColor = [255, 255, 255], level = "AA") {
+  const [r, g, b, a] = rgba(toHslaString(hsla2));
+  if (a === 1) {
+    const luminance1 = rgb2luminance([r, g, b]);
+    const luminance2 = rgb2luminance(contrastColor);
+    return (Math.max(luminance1, luminance2) + 0.05) / (Math.min(luminance1, luminance2) + 0.05) >= (level === "AA" ? 4.5 : 7);
+  }
+  const luminanceBlended = rgb2luminance([Math.round(r * a + contrastColor[0] * (1 - a)), Math.round(g * a + contrastColor[1] * (1 - a)), Math.round(b * a + contrastColor[2] * (1 - a))]);
+  const luminanceWhite = rgb2luminance(contrastColor);
+  return (Math.max(luminanceBlended, luminanceWhite) + 0.05) / (Math.min(luminanceBlended, luminanceWhite) + 0.05) >= (level === "AA" ? 4.5 : 7);
+}
+function rgb2luminance(rgb) {
+  const [cr, cg, cb] = rgb.map((c2) => {
+    c2 /= 255;
+    return c2 <= 0.03928 ? c2 / 12.92 : __pow((c2 + 0.055) / 1.055, 2.4);
+  });
+  return 0.2126 * cr + 0.7152 * cg + 0.0722 * cb;
 }
 function normalizeHue(hue) {
   hue = Math.round(hue);
@@ -198,30 +238,30 @@ const convert = {
   },
   hsl: {
     hex(value) {
-      const [h2, s, l, a] = hsla(value);
-      return toHexaString([...hsl2rgb(h2, s, l), a]);
+      const [h, s, l, a] = hsla(value);
+      return toHexaString([...hsl2rgb(h, s, l), a]);
     },
     rgb(value) {
-      const [h2, s, l, a] = hsla(value);
-      return toRgbaString([...hsl2rgb(h2, s, l), a]);
+      const [h, s, l, a] = hsla(value);
+      return toRgbaString([...hsl2rgb(h, s, l), a]);
     },
     hsv(value) {
-      const [h2, s, l, a] = hsla(value);
-      return toHsvaString([...hsl2hsv(h2, s, l), a]);
+      const [h, s, l, a] = hsla(value);
+      return toHsvaString([...hsl2hsv(h, s, l), a]);
     }
   },
   hsv: {
     hex(value) {
-      const [h2, s, v, a] = hsva(value);
-      return toHexaString([...hsv2rgb(h2, s, v), a]);
+      const [h, s, v, a] = hsva(value);
+      return toHexaString([...hsv2rgb(h, s, v), a]);
     },
     rgb(value) {
-      const [h2, s, v, a] = hsva(value);
-      return toRgbaString([...hsv2rgb(h2, s, v), a]);
+      const [h, s, v, a] = hsva(value);
+      return toRgbaString([...hsv2rgb(h, s, v), a]);
     },
     hsl(value) {
-      const [h2, s, v, a] = hsva(value);
-      return toHslaString([...hsv2hsl(h2, s, v), a]);
+      const [h, s, v, a] = hsva(value);
+      return toHslaString([...hsv2hsl(h, s, v), a]);
     }
   }
 };
@@ -229,13 +269,13 @@ function convertColor(value, mode, originalMode) {
   originalMode = originalMode || getModeFromValue(value);
   if (!originalMode) return null;
   if (originalMode === mode) return value;
-  const conversions = convert[originalMode];
-  return conversions[mode](value);
+  return convert[originalMode][mode](value);
 }
+const _hoisted_1$b = ["onMousedown"];
 const HANDLE_SIZE$2 = "12px";
 const HANDLE_SIZE_NUM$1 = 12;
 const RADIUS$2 = "6px";
-const AlphaSlider = defineComponent({
+var AlphaSlider_default = defineComponent({
   name: "AlphaSlider",
   props: {
     clsPrefix: {
@@ -280,7 +320,7 @@ const AlphaSlider = defineComponent({
       var _a;
       off("mousemove", document, handleMouseMove);
       off("mouseup", document, handleMouseUp);
-      (_a = props.onComplete) === null || _a === void 0 ? void 0 : _a.call(props);
+      (_a = props.onComplete) == null ? void 0 : _a.call(props);
     }
     return {
       railRef,
@@ -298,16 +338,16 @@ const AlphaSlider = defineComponent({
     const {
       clsPrefix
     } = this;
-    return h("div", {
-      class: `${clsPrefix}-color-picker-slider`,
+    return openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-slider`),
       ref: "railRef",
-      style: {
+      style: normalizeStyle({
         height: HANDLE_SIZE$2,
         borderRadius: RADIUS$2
-      },
+      }),
       onMousedown: this.handleMouseDown
-    }, h("div", {
-      style: {
+    }, [createBaseVNode("div", {
+      style: normalizeStyle({
         borderRadius: RADIUS$2,
         position: "absolute",
         left: 0,
@@ -315,77 +355,67 @@ const AlphaSlider = defineComponent({
         top: 0,
         bottom: 0,
         overflow: "hidden"
-      }
-    }, h("div", {
-      class: `${clsPrefix}-color-picker-checkboard`
-    }), h("div", {
-      class: `${clsPrefix}-color-picker-slider__image`,
-      style: {
+      })
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-checkboard`)
+    }, null, 2), createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-slider__image`),
+      style: normalizeStyle({
         backgroundImage: this.railBackgroundImage
-      }
-    })), this.rgba && h("div", {
-      style: {
+      })
+    }, null, 6)], 4), normalizeVNode(() => this.rgba && (openBlock(), createElementBlock("div", {
+      style: normalizeStyle({
         position: "absolute",
         left: RADIUS$2,
         right: RADIUS$2,
         top: 0,
         bottom: 0
-      }
-    }, h("div", {
-      class: `${clsPrefix}-color-picker-handle`,
-      style: {
+      })
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-handle`),
+      style: normalizeStyle({
         left: `calc(${this.alpha * 100}% - ${RADIUS$2})`,
         borderRadius: RADIUS$2,
         width: HANDLE_SIZE$2,
         height: HANDLE_SIZE$2
-      }
-    }, h("div", {
-      class: `${clsPrefix}-color-picker-handle__fill`,
-      style: {
+      })
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-handle__fill`),
+      style: normalizeStyle({
         backgroundColor: toRgbaString(this.rgba),
         borderRadius: RADIUS$2,
         width: HANDLE_SIZE$2,
         height: HANDLE_SIZE$2
-      }
-    }))));
+      })
+    }, null, 6)], 6)], 4)))], 46, _hoisted_1$b);
   }
 });
 const colorPickerInjectionKey = createInjectionKey("n-color-picker");
 function normalizeRgbUnit(value) {
-  if (/^\d{1,3}\.?\d*$/.test(value.trim())) {
-    return Math.max(0, Math.min(Number.parseInt(value), 255));
-  }
+  if (/^\d{1,3}\.?\d*$/.test(value.trim())) return Math.max(0, Math.min(Number.parseInt(value), 255));
   return false;
 }
 function normalizeHueUnit(value) {
-  if (/^\d{1,3}\.?\d*$/.test(value.trim())) {
-    return Math.max(0, Math.min(Number.parseInt(value), 360));
-  }
+  if (/^\d{1,3}\.?\d*$/.test(value.trim())) return Math.max(0, Math.min(Number.parseInt(value), 360));
   return false;
 }
 function normalizeSlvUnit(value) {
-  if (/^\d{1,3}\.?\d*$/.test(value.trim())) {
-    return Math.max(0, Math.min(Number.parseInt(value), 100));
-  }
+  if (/^\d{1,3}\.?\d*$/.test(value.trim())) return Math.max(0, Math.min(Number.parseInt(value), 100));
   return false;
 }
 function normalizeHexaUnit(value) {
   const trimmedValue = value.trim();
-  if (/^#[0-9a-fA-F]+$/.test(trimmedValue)) {
-    return [4, 5, 7, 9].includes(trimmedValue.length);
-  }
+  if (/^#[0-9a-fA-F]+$/.test(trimmedValue)) return [4, 5, 7, 9].includes(trimmedValue.length);
   return false;
 }
 function normalizeAlphaUnit(value) {
-  if (/^\d{1,3}\.?\d*%$/.test(value.trim())) {
-    return Math.max(0, Math.min(Number.parseInt(value) / 100, 100));
-  }
+  if (/^\d{1,3}\.?\d*%$/.test(value.trim())) return Math.max(0, Math.min(Number.parseInt(value) / 100, 100));
   return false;
 }
 const inputThemeOverrides = {
   paddingSmall: "0 4px"
 };
-const ColorInputUnit = defineComponent({
+var ColorInputUnit_default = defineComponent({
   name: "ColorInputUnit",
   props: {
     label: {
@@ -418,12 +448,8 @@ const ColorInputUnit = defineComponent({
       const {
         label
       } = props;
-      if (label === "HEX") {
-        return value;
-      }
-      if (label === "A") {
-        return `${Math.floor(value * 100)}%`;
-      }
+      if (label === "HEX") return value;
+      if (label === "A") return `${Math.floor(value * 100)}%`;
       return String(Math.floor(value));
     }
     function handleInputUpdateValue(value) {
@@ -435,47 +461,32 @@ const ColorInputUnit = defineComponent({
       switch (props.label) {
         case "HEX":
           valid = normalizeHexaUnit(value);
-          if (valid) {
-            props.onUpdateValue(value);
-          }
+          if (valid) props.onUpdateValue(value);
           inputValueRef.value = getInputString();
           break;
         case "H":
           unit = normalizeHueUnit(value);
-          if (unit === false) {
-            inputValueRef.value = getInputString();
-          } else {
-            props.onUpdateValue(unit);
-          }
+          if (unit === false) inputValueRef.value = getInputString();
+          else props.onUpdateValue(unit);
           break;
         case "S":
         case "L":
         case "V":
           unit = normalizeSlvUnit(value);
-          if (unit === false) {
-            inputValueRef.value = getInputString();
-          } else {
-            props.onUpdateValue(unit);
-          }
+          if (unit === false) inputValueRef.value = getInputString();
+          else props.onUpdateValue(unit);
           break;
         case "A":
           unit = normalizeAlphaUnit(value);
-          if (unit === false) {
-            inputValueRef.value = getInputString();
-          } else {
-            props.onUpdateValue(unit);
-          }
+          if (unit === false) inputValueRef.value = getInputString();
+          else props.onUpdateValue(unit);
           break;
         case "R":
         case "G":
         case "B":
           unit = normalizeRgbUnit(value);
-          if (unit === false) {
-            inputValueRef.value = getInputString();
-          } else {
-            props.onUpdateValue(unit);
-          }
-          break;
+          if (unit === false) inputValueRef.value = getInputString();
+          else props.onUpdateValue(unit);
       }
     }
     return {
@@ -489,7 +500,7 @@ const ColorInputUnit = defineComponent({
     const {
       mergedTheme
     } = this;
-    return h(__unplugin_components_0$1, {
+    return openBlock(), createBlock(Input_default, {
       size: "small",
       placeholder: this.label,
       theme: mergedTheme.peers.Input,
@@ -498,12 +509,12 @@ const ColorInputUnit = defineComponent({
       value: this.inputValue,
       onUpdateValue: this.handleInputUpdateValue,
       onChange: this.handleInputChange,
-      // add more space for xxx% input
-      style: this.label === "A" ? "flex-grow: 1.25;" : ""
-    });
+      style: normalizeStyle(this.label === "A" ? "flex-grow: 1.25;" : "")
+    }, null, 8, ["placeholder", "theme", "themeOverrides", "builtinThemeOverrides", "value", "onUpdateValue", "onChange", "style"]);
   }
 });
-const ColorInput = defineComponent({
+const _hoisted_1$a = ["onClick"];
+var ColorInput_default = defineComponent({
   name: "ColorInput",
   props: {
     clsPrefix: {
@@ -523,7 +534,6 @@ const ColorInput = defineComponent({
       required: true
     },
     value: {
-      // for hex to get percise value
       type: String,
       default: null
     },
@@ -551,11 +561,8 @@ const ColorInput = defineComponent({
           return;
         }
         let nextValueArr;
-        if (props.valueArr === null) {
-          nextValueArr = [0, 0, 0, 0];
-        } else {
-          nextValueArr = Array.from(props.valueArr);
-        }
+        if (props.valueArr === null) nextValueArr = [0, 0, 0, 0];
+        else nextValueArr = Array.from(props.valueArr);
         switch (props.mode) {
           case "hsv":
             nextValueArr[index] = value;
@@ -568,7 +575,6 @@ const ColorInput = defineComponent({
           case "hsl":
             nextValueArr[index] = value;
             props.onUpdateValue((showAlpha ? toHslaString : toHslString)(nextValueArr));
-            break;
         }
       }
     };
@@ -578,15 +584,15 @@ const ColorInput = defineComponent({
       clsPrefix,
       modes
     } = this;
-    return h("div", {
-      class: `${clsPrefix}-color-picker-input`
-    }, h("div", {
-      class: `${clsPrefix}-color-picker-input__mode`,
+    return openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-input`)
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-input__mode`),
       onClick: this.onUpdateMode,
-      style: {
+      style: normalizeStyle({
         cursor: modes.length === 1 ? "" : "pointer"
-      }
-    }, this.mode.toUpperCase() + (this.showAlpha ? "A" : "")), h(NInputGroup, null, {
+      })
+    }, [normalizeVNode(() => this.mode.toUpperCase() + (this.showAlpha ? "A" : ""))], 14, _hoisted_1$a), createVNode(InputGroup_default, null, {
       default: () => {
         const {
           mode,
@@ -597,44 +603,44 @@ const ColorInput = defineComponent({
           let hexValue = null;
           try {
             hexValue = valueArr === null ? null : (showAlpha ? toHexaString : toHexString)(valueArr);
-          } catch (_a) {
+          } catch (e) {
           }
-          return h(ColorInputUnit, {
+          return openBlock(), createBlock(ColorInputUnit_default, {
+            key: 1,
             label: "HEX",
             showAlpha,
             value: hexValue,
             onUpdateValue: (unitValue) => {
               this.handleUnitUpdateValue(0, unitValue);
             }
-          });
+          }, null, 8, ["showAlpha", "value", "onUpdateValue"]);
         }
-        return (mode + (showAlpha ? "a" : "")).split("").map((v, i) => h(ColorInputUnit, {
+        return (mode + (showAlpha ? "a" : "")).split("").map((v, i) => (openBlock(), createBlock(ColorInputUnit_default, {
           label: v.toUpperCase(),
           value: valueArr === null ? null : valueArr[i],
           onUpdateValue: (unitValue) => {
             this.handleUnitUpdateValue(i, unitValue);
           }
-        }));
+        }, null, 8, ["label", "value", "onUpdateValue"])));
       }
-    }));
+    }, 1024)], 2);
   }
 });
+const _hoisted_1$9 = ["onClick", "onKeydown"];
 function normalizeColor(color, mode) {
   if (mode === "hsv") {
-    const [h2, s, v, a] = hsva(color);
-    return toRgbaString([...hsv2rgb(h2, s, v), a]);
+    const [h, s, v, a] = hsva(color);
+    return toRgbaString([...hsv2rgb(h, s, v), a]);
   }
   return color;
 }
 function getHexFromName(color) {
   const ctx = document.createElement("canvas").getContext("2d");
-  if (!ctx) {
-    return "#000000";
-  }
+  if (!ctx) return "#000000";
   ctx.fillStyle = color;
   return ctx.fillStyle;
 }
-const ColorPickerSwatches = defineComponent({
+var ColorPickerSwatches_default = defineComponent({
   name: "ColorPickerSwatches",
   props: {
     clsPrefix: {
@@ -673,9 +679,8 @@ const ColorPickerSwatches = defineComponent({
       } = parsed;
       if (!swatchColorMode) {
         swatchColorMode = "hex";
-        if (/^[a-zA-Z]+$/.test(value)) {
-          value = getHexFromName(value);
-        } else {
+        if (/^[a-zA-Z]+$/.test(value)) value = getHexFromName(value);
+        else {
           warn("color-picker", `color ${value} in swatches is invalid.`);
           value = "#000000";
         }
@@ -699,10 +704,10 @@ const ColorPickerSwatches = defineComponent({
     const {
       clsPrefix
     } = this;
-    return h("div", {
-      class: `${clsPrefix}-color-picker-swatches`
-    }, this.parsedSwatchesRef.map((swatch) => h("div", {
-      class: `${clsPrefix}-color-picker-swatch`,
+    return openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-swatches`)
+    }, [normalizeVNode(() => this.parsedSwatchesRef.map((swatch) => (openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-swatch`),
       tabindex: 0,
       onClick: () => {
         this.handleSwatchSelect(swatch);
@@ -710,15 +715,16 @@ const ColorPickerSwatches = defineComponent({
       onKeydown: (e) => {
         this.handleSwatchKeyDown(e, swatch);
       }
-    }, h("div", {
-      class: `${clsPrefix}-color-picker-swatch__fill`,
-      style: {
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-swatch__fill`),
+      style: normalizeStyle({
         background: swatch.legalValue
-      }
-    }))));
+      })
+    }, null, 6)], 42, _hoisted_1$9))))], 2);
   }
 });
-const ColorPickerTrigger = defineComponent({
+const _hoisted_1$8 = ["onClick"];
+var ColorPickerTrigger_default = defineComponent({
   name: "ColorPickerTrigger",
   slots: Object,
   props: {
@@ -751,32 +757,38 @@ const ColorPickerTrigger = defineComponent({
         disabled
       } = props;
       const renderLabel = colorPickerSlots.label || renderLabelRef.value;
-      return h("div", {
-        class: [`${clsPrefix}-color-picker-trigger`, disabled && `${clsPrefix}-color-picker-trigger--disabled`],
+      return openBlock(), createElementBlock("div", {
+        class: normalizeClass$1([`${clsPrefix}-color-picker`, disabled && `${clsPrefix}-color-picker--disabled`]),
         onClick: disabled ? void 0 : onClick
-      }, h("div", {
-        class: `${clsPrefix}-color-picker-trigger__fill`
-      }, h("div", {
-        class: `${clsPrefix}-color-picker-checkboard`
-      }), h("div", {
-        style: {
+      }, [createBaseVNode("div", {
+        class: normalizeClass$1(`${clsPrefix}-color-picker__fill`)
+      }, [createBaseVNode("div", {
+        class: normalizeClass$1(`${clsPrefix}-color-picker-checkboard`)
+      }, null, 2), createBaseVNode("div", {
+        style: normalizeStyle({
           position: "absolute",
           left: 0,
           right: 0,
           top: 0,
           bottom: 0,
           backgroundColor: hsla2 ? toHslaString(hsla2) : ""
-        }
-      }), value && hsla2 ? h("div", {
-        class: `${clsPrefix}-color-picker-trigger__value`,
-        style: {
-          color: hsla2[2] > 50 || hsla2[3] < 0.5 ? "black" : "white"
-        }
-      }, renderLabel ? renderLabel(value) : value) : null));
+        })
+      }, null, 4), value && hsla2 ? (openBlock(), createElementBlock("div", {
+        key: 0,
+        class: normalizeClass$1(`${clsPrefix}-color-picker__value`),
+        style: normalizeStyle({
+          color: getWCAGContrast(hsla2) ? "white" : "black"
+        })
+      }, [renderLabel ? (openBlock(), createElementBlock(Fragment, {
+        key: 0
+      }, [normalizeVNode(() => renderLabel(value))], 64)) : (openBlock(), createElementBlock(Fragment, {
+        key: 1
+      }, [normalizeVNode(() => value)], 64))], 6)) : normalizeVNode(() => null)], 2)], 10, _hoisted_1$8);
     };
   }
 });
-const ColorPreview = defineComponent({
+const _hoisted_1$7 = ["value", "onChange"];
+var ColorPreview_default = defineComponent({
   name: "ColorPreview",
   props: {
     clsPrefix: {
@@ -804,7 +816,7 @@ const ColorPreview = defineComponent({
     function handleChange(e) {
       var _a;
       const value = e.target.value;
-      (_a = props.onUpdateColor) === null || _a === void 0 ? void 0 : _a.call(props, convertColor(value.toUpperCase(), props.mode, "hex"));
+      (_a = props.onUpdateColor) == null ? void 0 : _a.call(props, convertColor(value.toUpperCase(), props.mode, "hex"));
       e.stopPropagation();
     }
     return {
@@ -815,27 +827,28 @@ const ColorPreview = defineComponent({
     const {
       clsPrefix
     } = this;
-    return h("div", {
-      class: `${clsPrefix}-color-picker-preview__preview`
-    }, h("span", {
-      class: `${clsPrefix}-color-picker-preview__fill`,
-      style: {
+    return openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-preview__preview`)
+    }, [createBaseVNode("span", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-preview__fill`),
+      style: normalizeStyle({
         background: this.color || "#000000"
-      }
-    }), h("input", {
-      class: `${clsPrefix}-color-picker-preview__input`,
+      })
+    }, null, 6), createBaseVNode("input", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-preview__input`),
       type: "color",
       value: this.color,
       onChange: this.handleChange
-    }));
+    }, null, 42, _hoisted_1$7)], 2);
   }
 });
+const _hoisted_1$6 = ["onMousedown"];
 const HANDLE_SIZE$1 = "12px";
 const HANDLE_SIZE_NUM = 12;
 const RADIUS$1 = "6px";
 const RADIUS_NUM = 6;
 const GRADIENT = "linear-gradient(90deg,red,#ff0 16.66%,#0f0 33.33%,#0ff 50%,#00f 66.66%,#f0f 83.33%,red)";
-const HueSlider = defineComponent({
+var HueSlider_default = defineComponent({
   name: "HueSlider",
   props: {
     clsPrefix: {
@@ -876,7 +889,7 @@ const HueSlider = defineComponent({
       var _a;
       off("mousemove", document, handleMouseMove);
       off("mouseup", document, handleMouseUp);
-      (_a = props.onComplete) === null || _a === void 0 ? void 0 : _a.call(props);
+      (_a = props.onComplete) == null ? void 0 : _a.call(props);
     }
     return {
       railRef,
@@ -887,53 +900,54 @@ const HueSlider = defineComponent({
     const {
       clsPrefix
     } = this;
-    return h("div", {
-      class: `${clsPrefix}-color-picker-slider`,
-      style: {
+    return openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-slider`),
+      style: normalizeStyle({
         height: HANDLE_SIZE$1,
         borderRadius: RADIUS$1
-      }
-    }, h("div", {
+      })
+    }, [createBaseVNode("div", {
       ref: "railRef",
-      style: {
+      style: normalizeStyle({
         boxShadow: "inset 0 0 2px 0 rgba(0, 0, 0, .24)",
         boxSizing: "border-box",
         backgroundImage: GRADIENT,
         height: HANDLE_SIZE$1,
         borderRadius: RADIUS$1,
         position: "relative"
-      },
+      }),
       onMousedown: this.handleMouseDown
-    }, h("div", {
-      style: {
+    }, [createBaseVNode("div", {
+      style: normalizeStyle({
         position: "absolute",
         left: RADIUS$1,
         right: RADIUS$1,
         top: 0,
         bottom: 0
-      }
-    }, h("div", {
-      class: `${clsPrefix}-color-picker-handle`,
-      style: {
+      })
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-handle`),
+      style: normalizeStyle({
         left: `calc((${this.hue}%) / 359 * 100 - ${RADIUS$1})`,
         borderRadius: RADIUS$1,
         width: HANDLE_SIZE$1,
         height: HANDLE_SIZE$1
-      }
-    }, h("div", {
-      class: `${clsPrefix}-color-picker-handle__fill`,
-      style: {
+      })
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-handle__fill`),
+      style: normalizeStyle({
         backgroundColor: `hsl(${this.hue}, 100%, 50%)`,
         borderRadius: RADIUS$1,
         width: HANDLE_SIZE$1,
         height: HANDLE_SIZE$1
-      }
-    })))));
+      })
+    }, null, 6)], 6)], 4)], 44, _hoisted_1$6)], 6);
   }
 });
+const _hoisted_1$5 = ["onMousedown"];
 const HANDLE_SIZE = "12px";
 const RADIUS = "6px";
-const Pallete = defineComponent({
+var Pallete_default = defineComponent({
   name: "Pallete",
   props: {
     clsPrefix: {
@@ -944,7 +958,6 @@ const Pallete = defineComponent({
       type: Array,
       default: null
     },
-    // 0 - 360
     displayedHue: {
       type: Number,
       required: true
@@ -988,7 +1001,7 @@ const Pallete = defineComponent({
       var _a;
       off("mousemove", document, handleMouseMove);
       off("mouseup", document, handleMouseUp);
-      (_a = props.onComplete) === null || _a === void 0 ? void 0 : _a.call(props);
+      (_a = props.onComplete) == null ? void 0 : _a.call(props);
     }
     return {
       palleteRef,
@@ -1006,48 +1019,41 @@ const Pallete = defineComponent({
     const {
       clsPrefix
     } = this;
-    return h("div", {
-      class: `${clsPrefix}-color-picker-pallete`,
+    return openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-pallete`),
       onMousedown: this.handleMouseDown,
       ref: "palleteRef"
-    }, h("div", {
-      class: `${clsPrefix}-color-picker-pallete__layer`,
-      style: {
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-pallete__layer`),
+      style: normalizeStyle({
         backgroundImage: `linear-gradient(90deg, white, hsl(${this.displayedHue}, 100%, 50%))`
-      }
-    }), h("div", {
-      class: `${clsPrefix}-color-picker-pallete__layer ${clsPrefix}-color-picker-pallete__layer--shadowed`,
+      })
+    }, null, 6), createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-pallete__layer ${clsPrefix}-color-picker-pallete__layer--shadowed`),
       style: {
         backgroundImage: "linear-gradient(180deg, rgba(0, 0, 0, 0%), rgba(0, 0, 0, 100%))"
       }
-    }), this.rgba && h("div", {
-      class: `${clsPrefix}-color-picker-handle`,
-      style: {
+    }, null, 2), normalizeVNode(() => this.rgba && (openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-handle`),
+      style: normalizeStyle({
         width: HANDLE_SIZE,
         height: HANDLE_SIZE,
         borderRadius: RADIUS,
         left: `calc(${this.displayedSv[0]}% - ${RADIUS})`,
         bottom: `calc(${this.displayedSv[1]}% - ${RADIUS})`
-      }
-    }, h("div", {
-      class: `${clsPrefix}-color-picker-handle__fill`,
-      style: {
+      })
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1(`${clsPrefix}-color-picker-handle__fill`),
+      style: normalizeStyle({
         backgroundColor: this.handleColor,
         borderRadius: RADIUS,
         width: HANDLE_SIZE,
         height: HANDLE_SIZE
-      }
-    })));
+      })
+    }, null, 6)], 6)))], 42, _hoisted_1$5);
   }
 });
-const style = c([cB("color-picker", `
- display: inline-block;
- box-sizing: border-box;
- height: var(--n-height);
- font-size: var(--n-font-size);
- width: 100%;
- position: relative;
- `), cB("color-picker-panel", `
+var index_cssr_default = c([cB("color-picker-panel", `
  margin: 4px 0;
  width: 240px;
  font-size: var(--n-panel-font-size);
@@ -1162,14 +1168,18 @@ const style = c([cB("color-picker", `
  border-top: 1px solid var(--n-divider-color);
  padding: 8px 12px;
  justify-content: flex-end;
- `, [cB("button", "margin-left: 8px;")]), cB("color-picker-trigger", `
- border: var(--n-border);
- height: 100%;
+ `, [cB("button", "margin-left: 8px;")]), cB("color-picker", `
+ display: inline-block;
  box-sizing: border-box;
+ height: var(--n-height);
+ font-size: var(--n-font-size);
+ width: 100%;
+ position: relative;
+ cursor: pointer;
+ border: var(--n-border);
  border-radius: var(--n-border-radius);
  transition: border-color .3s var(--n-bezier);
- cursor: pointer;
- `, [cE("value", `
+ `, [cM("disabled", "cursor: not-allowed"), cE("value", `
  white-space: nowrap;
  position: relative;
  `), cE("fill", `
@@ -1182,7 +1192,7 @@ const style = c([cB("color-picker", `
  right: 4px;
  top: 4px;
  bottom: 4px;
- `), cM("disabled", "cursor: not-allowed"), cB("color-picker-checkboard", `
+ `), cB("color-picker-checkboard", `
  border-radius: var(--n-border-radius);
  `, [c("&::after", `
  --n-block-size: calc((var(--n-height) - 8px) / 3);
@@ -1221,7 +1231,7 @@ const style = c([cB("color-picker", `
  filter: blur(2px);
  content: "";
  `)])])])])]);
-const colorPickerProps = Object.assign(Object.assign({}, useTheme.props), {
+const colorPickerProps = __spreadProps(__spreadValues({}, useTheme.props), {
   value: String,
   show: {
     type: Boolean,
@@ -1231,7 +1241,6 @@ const colorPickerProps = Object.assign(Object.assign({}, useTheme.props), {
   defaultValue: String,
   modes: {
     type: Array,
-    // no hsva by default since browser doesn't support it
     default: () => ["rgb", "hex", "hsl"]
   },
   placement: {
@@ -1264,16 +1273,41 @@ const colorPickerProps = Object.assign(Object.assign({}, useTheme.props), {
   "onUpdate:value": [Function, Array],
   onUpdateValue: [Function, Array]
 });
-const __unplugin_components_0 = defineComponent({
+var ColorPicker_default = defineComponent({
   name: "ColorPicker",
+  inheritAttrs: false,
   props: colorPickerProps,
   slots: Object,
   setup(props, {
     slots
   }) {
-    const selfRef = ref(null);
+    let triggerRef = null;
+    function setTriggerRef(el) {
+      triggerRef = el;
+    }
     let upcomingValue = null;
-    const formItem = useFormItem(props);
+    const {
+      mergedClsPrefixRef,
+      namespaceRef,
+      inlineThemeDisabled,
+      mergedComponentPropsRef
+    } = useConfig(props);
+    const formItem = useFormItem(props, {
+      mergedSize: (NFormItem) => {
+        var _a, _b;
+        const {
+          size
+        } = props;
+        if (size) return size;
+        const {
+          mergedSize: formItemSize
+        } = NFormItem || {};
+        if (formItemSize == null ? void 0 : formItemSize.value) return formItemSize.value;
+        const configSize = (_b = (_a = mergedComponentPropsRef == null ? void 0 : mergedComponentPropsRef.value) == null ? void 0 : _a.ColorPicker) == null ? void 0 : _b.size;
+        if (configSize) return configSize;
+        return "medium";
+      }
+    });
     const {
       mergedSizeRef,
       mergedDisabledRef
@@ -1281,12 +1315,7 @@ const __unplugin_components_0 = defineComponent({
     const {
       localeRef
     } = useLocale("global");
-    const {
-      mergedClsPrefixRef,
-      namespaceRef,
-      inlineThemeDisabled
-    } = useConfig(props);
-    const themeRef = useTheme("ColorPicker", "-color-picker", style, colorPickerLight, props, mergedClsPrefixRef);
+    const themeRef = useTheme("ColorPicker", "-color-picker", index_cssr_default, colorPickerLight, props, mergedClsPrefixRef);
     provide(colorPickerInjectionKey, {
       themeRef,
       renderLabelRef: toRef(props, "renderLabel"),
@@ -1323,11 +1352,8 @@ const __unplugin_components_0 = defineComponent({
         value: displayedMode
       } = displayedModeRef;
       const currentModeIndex = modes2.findIndex((mode) => mode === displayedMode);
-      if (~currentModeIndex) {
-        displayedModeRef.value = modes2[(currentModeIndex + 1) % modes2.length];
-      } else {
-        displayedModeRef.value = "rgb";
-      }
+      if (~currentModeIndex) displayedModeRef.value = modes2[(currentModeIndex + 1) % modes2.length];
+      else displayedModeRef.value = "rgb";
     }
     let _h, s, l, v, r, g, b, a;
     const hsvaRef = computed(() => {
@@ -1417,7 +1443,6 @@ const __unplugin_components_0 = defineComponent({
           break;
         case "hex":
           doUpdateValue((showAlpha ? toHexaString : toHexString)([...hsv2rgb(hue, s2, v2), alpha]), "cursor");
-          break;
       }
     }
     function handleUpdateHue(hue) {
@@ -1425,9 +1450,7 @@ const __unplugin_components_0 = defineComponent({
       const {
         value: hsvaArr
       } = hsvaRef;
-      if (!hsvaArr) {
-        return;
-      }
+      if (!hsvaArr) return;
       const [, s2, v2, a2] = hsvaArr;
       const {
         showAlpha
@@ -1444,7 +1467,6 @@ const __unplugin_components_0 = defineComponent({
           break;
         case "hsl":
           doUpdateValue((showAlpha ? toHslaString : toHslString)([...hsv2hsl(hue, s2, v2), a2]), "cursor");
-          break;
       }
     }
     function handleUpdateAlpha(alpha) {
@@ -1464,16 +1486,12 @@ const __unplugin_components_0 = defineComponent({
         case "hsl":
           [_h, s, l] = hslaRef.value;
           doUpdateValue(toHslaString([_h, s, l, alpha]), "cursor");
-          break;
       }
       displayedAlphaRef.value = alpha;
     }
     function doUpdateValue(value, updateSource) {
-      if (updateSource === "cursor") {
-        upcomingValue = value;
-      } else {
-        upcomingValue = null;
-      }
+      if (updateSource === "cursor") upcomingValue = value;
+      else upcomingValue = null;
       const {
         nTriggerFormChange,
         nTriggerFormInput
@@ -1490,7 +1508,7 @@ const __unplugin_components_0 = defineComponent({
     }
     function handleInputUpdateValue(value) {
       doUpdateValue(value, "input");
-      void nextTick(handleComplete);
+      nextTick(handleComplete);
     }
     function handleComplete(pushStack = true) {
       const {
@@ -1504,9 +1522,7 @@ const __unplugin_components_0 = defineComponent({
         const {
           onComplete
         } = props;
-        if (onComplete) {
-          onComplete(value);
-        }
+        if (onComplete) onComplete(value);
         const {
           value: undoStack
         } = undoStackRef;
@@ -1544,9 +1560,7 @@ const __unplugin_components_0 = defineComponent({
       const {
         onClear
       } = props;
-      if (onClear) {
-        onClear();
-      }
+      if (onClear) onClear();
       doUpdateShow(false);
     }
     function handleConfirm() {
@@ -1556,9 +1570,7 @@ const __unplugin_components_0 = defineComponent({
       const {
         onConfirm
       } = props;
-      if (onConfirm) {
-        onConfirm(value);
-      }
+      if (onConfirm) onConfirm(value);
       doUpdateShow(false);
     }
     const undoableRef = computed(() => valueIndexRef.value >= 1);
@@ -1625,7 +1637,6 @@ const __unplugin_components_0 = defineComponent({
       return mergedSizeRef.value[0];
     }), cssVarsRef, props) : void 0;
     function renderPanel() {
-      var _a;
       const {
         value: rgba2
       } = rgbaRef;
@@ -1643,104 +1654,120 @@ const __unplugin_components_0 = defineComponent({
       const {
         value: mergedClsPrefix
       } = mergedClsPrefixRef;
-      return h("div", {
-        class: [`${mergedClsPrefix}-color-picker-panel`, themeClassHandle === null || themeClassHandle === void 0 ? void 0 : themeClassHandle.themeClass.value],
-        onDragstart: (e) => {
-          e.preventDefault();
-        },
-        style: inlineThemeDisabled ? void 0 : cssVarsRef.value
-      }, h("div", {
-        class: `${mergedClsPrefix}-color-picker-control`
-      }, h(Pallete, {
-        clsPrefix: mergedClsPrefix,
-        rgba: rgba2,
-        displayedHue,
-        displayedSv: displayedSvRef.value,
-        onUpdateSV: handleUpdateSv,
-        onComplete: handleComplete
-      }), h("div", {
-        class: `${mergedClsPrefix}-color-picker-preview`
-      }, h("div", {
-        class: `${mergedClsPrefix}-color-picker-preview__sliders`
-      }, h(HueSlider, {
-        clsPrefix: mergedClsPrefix,
-        hue: displayedHue,
-        onUpdateHue: handleUpdateHue,
-        onComplete: handleComplete
-      }), props.showAlpha ? h(AlphaSlider, {
-        clsPrefix: mergedClsPrefix,
-        rgba: rgba2,
-        alpha: displayedAlphaRef.value,
-        onUpdateAlpha: handleUpdateAlpha,
-        onComplete: handleComplete
-      }) : null), props.showPreview ? h(ColorPreview, {
-        clsPrefix: mergedClsPrefix,
-        mode: displayedModeRef.value,
-        color: rgbaRef.value && toHexString(rgbaRef.value),
-        onUpdateColor: (color) => {
-          doUpdateValue(color, "input");
-        }
-      }) : null), h(ColorInput, {
-        clsPrefix: mergedClsPrefix,
-        showAlpha: props.showAlpha,
-        mode: displayedModeRef.value,
-        modes: modes2,
-        onUpdateMode: handleUpdateDisplayedMode,
-        value: mergedValueRef.value,
-        valueArr: mergedValueArrRef.value,
-        onUpdateValue: handleInputUpdateValue
-      }), ((_a = props.swatches) === null || _a === void 0 ? void 0 : _a.length) && h(ColorPickerSwatches, {
-        clsPrefix: mergedClsPrefix,
-        mode: displayedModeRef.value,
-        swatches: props.swatches,
-        onUpdateColor: (color) => {
-          doUpdateValue(color, "input");
-        }
-      })), (actions === null || actions === void 0 ? void 0 : actions.length) ? h("div", {
-        class: `${mergedClsPrefix}-color-picker-action`
-      }, actions.includes("confirm") && h(Button, {
-        size: "small",
-        onClick: handleConfirm,
-        theme: mergedTheme.peers.Button,
-        themeOverrides: mergedTheme.peerOverrides.Button
-      }, {
-        default: () => localeRef.value.confirm
-      }), actions.includes("clear") && h(Button, {
-        size: "small",
-        onClick: handleClear,
-        disabled: !mergedValueRef.value,
-        theme: mergedTheme.peers.Button,
-        themeOverrides: mergedTheme.peerOverrides.Button
-      }, {
-        default: () => localeRef.value.clear
-      })) : null, slots.action ? h("div", {
-        class: `${mergedClsPrefix}-color-picker-action`
-      }, {
-        default: slots.action
-      }) : internalActions ? h("div", {
-        class: `${mergedClsPrefix}-color-picker-action`
-      }, internalActions.includes("undo") && h(Button, {
-        size: "small",
-        onClick: undo,
-        disabled: !undoableRef.value,
-        theme: mergedTheme.peers.Button,
-        themeOverrides: mergedTheme.peerOverrides.Button
-      }, {
-        default: () => localeRef.value.undo
-      }), internalActions.includes("redo") && h(Button, {
-        size: "small",
-        onClick: redo,
-        disabled: !redoableRef.value,
-        theme: mergedTheme.peers.Button,
-        themeOverrides: mergedTheme.peerOverrides.Button
-      }, {
-        default: () => localeRef.value.redo
-      })) : null);
+      return (() => {
+        const _cache = createVNodeCache("550d4636453f407b");
+        return openBlock(), createElementBlock("div", {
+          class: normalizeClass$1([`${mergedClsPrefix}-color-picker-panel`, themeClassHandle == null ? void 0 : themeClassHandle.themeClass.value]),
+          onDragstart: _cache[0] || (_cache[0] = (e) => {
+            e.preventDefault();
+          }),
+          style: normalizeStyle(inlineThemeDisabled ? void 0 : cssVarsRef.value)
+        }, [createBaseVNode("div", {
+          class: normalizeClass$1(`${mergedClsPrefix}-color-picker-control`)
+        }, [(openBlock(), createBlock(Pallete_default, {
+          clsPrefix: mergedClsPrefix,
+          rgba: rgba2,
+          displayedHue,
+          displayedSv: displayedSvRef.value,
+          onUpdateSV: handleUpdateSv,
+          onComplete: handleComplete
+        }, null, 8, ["clsPrefix", "rgba", "displayedHue", "displayedSv", "onUpdateSV", "onComplete"])), createBaseVNode("div", {
+          class: normalizeClass$1(`${mergedClsPrefix}-color-picker-preview`)
+        }, [createBaseVNode("div", {
+          class: normalizeClass$1(`${mergedClsPrefix}-color-picker-preview__sliders`)
+        }, [(openBlock(), createBlock(HueSlider_default, {
+          clsPrefix: mergedClsPrefix,
+          hue: displayedHue,
+          onUpdateHue: handleUpdateHue,
+          onComplete: handleComplete
+        }, null, 8, ["clsPrefix", "hue", "onUpdateHue", "onComplete"])), props.showAlpha ? (openBlock(), createBlock(AlphaSlider_default, {
+          key: 0,
+          clsPrefix: mergedClsPrefix,
+          rgba: rgba2,
+          alpha: displayedAlphaRef.value,
+          onUpdateAlpha: handleUpdateAlpha,
+          onComplete: handleComplete
+        }, null, 8, ["clsPrefix", "rgba", "alpha", "onUpdateAlpha", "onComplete"])) : normalizeVNode(() => null)], 2), props.showPreview ? (openBlock(), createBlock(ColorPreview_default, {
+          key: 0,
+          clsPrefix: mergedClsPrefix,
+          mode: displayedModeRef.value,
+          color: rgbaRef.value && toHexString(rgbaRef.value),
+          onUpdateColor: _cache[1] || (_cache[1] = (color) => {
+            doUpdateValue(color, "input");
+          })
+        }, null, 8, ["clsPrefix", "mode", "color"])) : normalizeVNode(() => null)], 2), (openBlock(), createBlock(ColorInput_default, {
+          clsPrefix: mergedClsPrefix,
+          showAlpha: props.showAlpha,
+          mode: displayedModeRef.value,
+          modes: modes2,
+          onUpdateMode: handleUpdateDisplayedMode,
+          value: mergedValueRef.value,
+          valueArr: mergedValueArrRef.value,
+          onUpdateValue: handleInputUpdateValue
+        }, null, 8, ["clsPrefix", "showAlpha", "mode", "modes", "onUpdateMode", "value", "valueArr", "onUpdateValue"])), normalizeVNode(() => {
+          var _a;
+          return ((_a = props.swatches) == null ? void 0 : _a.length) && (() => {
+            const _cache2 = createVNodeCache("1de0b88852ebf5cb");
+            return openBlock(), createBlock(ColorPickerSwatches_default, {
+              clsPrefix: mergedClsPrefix,
+              mode: displayedModeRef.value,
+              swatches: props.swatches,
+              onUpdateColor: _cache2[0] || (_cache2[0] = (color) => {
+                doUpdateValue(color, "input");
+              })
+            }, null, 8, ["clsPrefix", "mode", "swatches"]);
+          })();
+        })], 2), (actions == null ? void 0 : actions.length) ? (openBlock(), createElementBlock("div", {
+          key: 0,
+          class: normalizeClass$1(`${mergedClsPrefix}-color-picker-action`)
+        }, [normalizeVNode(() => actions.includes("confirm") && (openBlock(), createBlock(Button, {
+          size: "small",
+          onClick: handleConfirm,
+          theme: mergedTheme.peers.Button,
+          themeOverrides: mergedTheme.peerOverrides.Button
+        }, {
+          default: () => localeRef.value.confirm
+        }, 1032, ["onClick", "theme", "themeOverrides"]))), normalizeVNode(() => actions.includes("clear") && (openBlock(), createBlock(Button, {
+          size: "small",
+          onClick: handleClear,
+          disabled: !mergedValueRef.value,
+          theme: mergedTheme.peers.Button,
+          themeOverrides: mergedTheme.peerOverrides.Button
+        }, {
+          default: () => localeRef.value.clear
+        }, 1032, ["onClick", "disabled", "theme", "themeOverrides"])))], 2)) : normalizeVNode(() => null), slots.action ? (openBlock(), createElementBlock("div", {
+          key: 2,
+          class: normalizeClass$1(`${mergedClsPrefix}-color-picker-action`)
+        }, [normalizeVNode(() => {
+          var _a;
+          return (_a = slots.action) == null ? void 0 : _a.call(slots);
+        })], 2)) : (openBlock(), createElementBlock(Fragment, {
+          key: 3
+        }, [internalActions ? (openBlock(), createElementBlock("div", {
+          key: 0,
+          class: normalizeClass$1(`${mergedClsPrefix}-color-picker-action`)
+        }, [normalizeVNode(() => internalActions.includes("undo") && (openBlock(), createBlock(Button, {
+          size: "small",
+          onClick: undo,
+          disabled: !undoableRef.value,
+          theme: mergedTheme.peers.Button,
+          themeOverrides: mergedTheme.peerOverrides.Button
+        }, {
+          default: () => localeRef.value.undo
+        }, 1032, ["onClick", "disabled", "theme", "themeOverrides"]))), normalizeVNode(() => internalActions.includes("redo") && (openBlock(), createBlock(Button, {
+          size: "small",
+          onClick: redo,
+          disabled: !redoableRef.value,
+          theme: mergedTheme.peers.Button,
+          themeOverrides: mergedTheme.peerOverrides.Button
+        }, {
+          default: () => localeRef.value.redo
+        }, 1032, ["onClick", "disabled", "theme", "themeOverrides"])))], 2)) : normalizeVNode(() => null)], 64))], 38);
+      })();
     }
     return {
       mergedClsPrefix: mergedClsPrefixRef,
       namespace: namespaceRef,
-      selfRef,
       hsla: hslaRef,
       rgba: rgbaRef,
       mergedShow: mergedShowRef,
@@ -1749,19 +1776,22 @@ const __unplugin_components_0 = defineComponent({
       adjustedTo: useAdjustedTo(props),
       mergedValue: mergedValueRef,
       handleTriggerClick() {
+        if (mergedDisabledRef.value) return;
         doUpdateShow(true);
       },
+      setTriggerRef,
       handleClickOutside(e) {
-        var _a;
-        if ((_a = selfRef.value) === null || _a === void 0 ? void 0 : _a.contains(getPreciseEventTarget(e))) {
-          return;
+        if (triggerRef instanceof Element) {
+          if (triggerRef.contains(getPreciseEventTarget(e))) return;
+        } else if (triggerRef) {
+          if (triggerRef.$el.contains(getPreciseEventTarget(e))) return;
         }
         doUpdateShow(false);
       },
       renderPanel,
       cssVars: inlineThemeDisabled ? void 0 : cssVarsRef,
-      themeClass: themeClassHandle === null || themeClassHandle === void 0 ? void 0 : themeClassHandle.themeClass,
-      onRender: themeClassHandle === null || themeClassHandle === void 0 ? void 0 : themeClassHandle.onRender
+      themeClass: themeClassHandle == null ? void 0 : themeClassHandle.themeClass,
+      onRender: themeClassHandle == null ? void 0 : themeClassHandle.onRender
     };
   },
   render() {
@@ -1769,37 +1799,44 @@ const __unplugin_components_0 = defineComponent({
       mergedClsPrefix,
       onRender
     } = this;
-    onRender === null || onRender === void 0 ? void 0 : onRender();
-    return h("div", {
-      class: [this.themeClass, `${mergedClsPrefix}-color-picker`],
-      ref: "selfRef",
-      style: this.cssVars
-    }, h(Binder, null, {
-      default: () => [h(VTarget, null, {
-        default: () => h(ColorPickerTrigger, {
-          clsPrefix: mergedClsPrefix,
-          value: this.mergedValue,
-          hsla: this.hsla,
-          disabled: this.mergedDisabled,
-          onClick: this.handleTriggerClick
-        })
-      }), h(VFollower, {
+    onRender == null ? void 0 : onRender();
+    return openBlock(), createBlock(Binder, null, {
+      default: () => [(openBlock(), createBlock(VTarget, null, {
+        default: () => {
+          const triggerProps = mergeProps(this.$attrs, {
+            ref: this.setTriggerRef,
+            value: this.mergedValue,
+            style: this.cssVars,
+            class: this.themeClass
+          });
+          triggerProps.onClick = mergeEventHandlers([this.mergedDisabled ? void 0 : this.handleTriggerClick, this.$attrs.onClick]);
+          return resolveWrappedSlotWithProps(this.$slots.trigger, keep(triggerProps, ["value", "onClick", "ref"]), (children) => {
+            return children || (openBlock(), createBlock(ColorPickerTrigger_default, mergeProps(triggerProps, {
+              clsPrefix: mergedClsPrefix,
+              hsla: this.hsla,
+              disabled: this.mergedDisabled
+            }), null, 16, ["clsPrefix", "hsla", "disabled"]));
+          });
+        }
+      }, 1024)), (openBlock(), createBlock(VFollower, {
         placement: this.placement,
         show: this.mergedShow,
         containerClass: this.namespace,
         teleportDisabled: this.adjustedTo === useAdjustedTo.tdkey,
         to: this.adjustedTo
       }, {
-        default: () => h(Transition, {
+        _: 1,
+        default: normalizeSlot(() => (openBlock(), createBlock(Transition, {
           name: "fade-in-scale-up-transition",
           appear: this.isMounted
         }, {
-          default: () => this.mergedShow ? withDirectives(this.renderPanel(), [[clickoutside, this.handleClickOutside, void 0, {
+          _: 1,
+          default: normalizeSlot(() => this.mergedShow ? withDirectives(this.renderPanel(), [[clickoutside, this.handleClickOutside, void 0, {
             capture: true
-          }]]) : null
-        })
-      })]
-    }));
+          }]]) : null)
+        }, 8, ["appear"])))
+      }, 8, ["placement", "show", "containerClass", "teleportDisabled", "to"]))]
+    }, 1024);
   }
 });
 const _hoisted_1$4 = {
@@ -1873,12 +1910,12 @@ const _sfc_main$1 = {
     let props = __props;
     let inputValue = ref(props.defaultValue);
     return (_ctx, _cache) => {
-      const _component_n_input = __unplugin_components_0$1;
+      const _component_n_input = Input_default;
       const _component_i_hugeicons_link_square_01 = __unplugin_components_1;
       const _component_i_hugeicons_checkmark_square_01 = __unplugin_components_2;
       const _component_n_icon = NIcon;
       const _component_n_button = Button;
-      const _component_n_card = __unplugin_components_5;
+      const _component_n_card = Card_default;
       return openBlock(), createElementBlock("div", _hoisted_1$1, [
         createVNode(_component_n_card, { class: "setting-item-card" }, {
           default: withCtx(() => [
@@ -1932,7 +1969,7 @@ const _sfc_main$1 = {
   }
 };
 const settingItem = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-bfd866b9"]]);
-const buildInfo = { version: "1.1.8", buildNumber: "5f0a34c", buildTime: "2025-09-07 12:27:37" };
+const buildInfo = { version: "1.1.9", buildNumber: "1944fab", buildTime: "2026-12-15 08:36:02" };
 const _hoisted_1 = { class: "setting" };
 const _hoisted_2 = { class: "w-128px" };
 const _sfc_main = {
@@ -1997,12 +2034,12 @@ const _sfc_main = {
       });
     }
     return (_ctx, _cache) => {
-      const _component_n_color_picker = __unplugin_components_0;
+      const _component_n_color_picker = ColorPicker_default;
       const _component_i_hugeicons_arrow_down_01 = __unplugin_components_1$1;
       const _component_n_icon = NIcon;
       const _component_n_button = Button;
-      const _component_n_dropdown = __unplugin_components_4;
-      const _component_n_slider = __unplugin_components_5$1;
+      const _component_n_dropdown = Dropdown_default;
+      const _component_n_slider = Slider_default;
       return openBlock(), createElementBlock("div", null, [
         createBaseVNode("div", _hoisted_1, [
           withDirectives(createVNode(settingItem, {

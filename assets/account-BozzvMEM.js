@@ -18,10 +18,10 @@ var __async = (__this, __arguments, generator) => {
     step((generator = generator.apply(__this, __arguments)).next());
   });
 };
-import { aQ as _export_sfc, r as ref, aM as createElementBlock, aN as openBlock, aO as createBaseVNode, u as unref, aV as toDisplayString, aP as createVNode, aU as useCssVars } from "./font-CKJR5mIm.js";
-import { u as useUserStore, w as useThemeStore, H as areaData, B as useRouter } from "./index-B7A6oDOs.js";
-import { i as itemCardList } from "./itemCardList-DiklbKx3.js";
-import "./Ellipsis-BU5lwEe2.js";
+import { aV as _export_sfc, o as openBlock, c as createElementBlock, a as createBaseVNode, b as unref, aX as toDisplayString, f as createVNode, r as ref, u as useCssVars } from "./font-CdyFGSr8.js";
+import { u as useUserStore, D as useThemeStore, E as useRouter, P as areaData } from "./index-DRSw_6hT.js";
+import { i as itemCardList } from "./itemCardList-CCFOvqoy.js";
+import "./Ellipsis-DXh2BtG9.js";
 const _hoisted_1 = { class: "account-user-detail" };
 const _hoisted_2 = { class: "account-user-avatar-box" };
 const _hoisted_3 = ["src"];
@@ -34,7 +34,7 @@ const _sfc_main = {
   __name: "account",
   setup(__props) {
     useCssVars((_ctx) => ({
-      "76884758": unref(themeStore).mainColors[2] + `80`
+      "v76884758": unref(themeStore).mainColors[2] + `80`
     }));
     const userStore = useUserStore();
     const themeStore = useThemeStore();

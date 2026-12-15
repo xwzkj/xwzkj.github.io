@@ -1,6 +1,6 @@
-import { m as markRaw, aM as createElementBlock, aN as openBlock, aO as createBaseVNode, aQ as _export_sfc, r as ref, u as unref, aP as createVNode, aR as withCtx, F as createTextVNode, aV as toDisplayString, aH as NIcon, b2 as normalizeStyle, aU as useCssVars, d as defineComponent, aT as createCommentVNode, G as Fragment, aX as renderList } from "./font-CKJR5mIm.js";
-import { w as useThemeStore, B as useRouter, I as getColorFromImg, J as mixColor } from "./index-B7A6oDOs.js";
-import { _ as __unplugin_components_1$1 } from "./Ellipsis-BU5lwEe2.js";
+import { E as Ellipsis_default } from "./Ellipsis-DXh2BtG9.js";
+import { m as markRaw, o as openBlock, c as createElementBlock, a as createBaseVNode, aV as _export_sfc, u as useCssVars, r as ref, b as unref, f as createVNode, w as withCtx, aa as createTextVNode, aX as toDisplayString, N as NIcon, at as normalizeStyle, d as defineComponent, aW as createCommentVNode, V as Fragment, aY as renderList } from "./font-CdyFGSr8.js";
+import { D as useThemeStore, E as useRouter, Q as getColorFromImg, R as mixColor } from "./index-DRSw_6hT.js";
 const _hoisted_1$2 = {
   viewBox: "0 0 24 24",
   width: "1.2em",
@@ -30,7 +30,7 @@ const _sfc_main$1 = {
   setup(__props) {
     var _a;
     useCssVars((_ctx) => ({
-      "03dbbeaf": unref(itemColor)
+      "v03dbbeaf": unref(itemColor)
     }));
     let themeStore = useThemeStore();
     let props = __props;
@@ -44,7 +44,7 @@ const _sfc_main$1 = {
     const router = useRouter();
     return (_ctx, _cache) => {
       var _a2;
-      const _component_n_ellipsis = __unplugin_components_1$1;
+      const _component_n_ellipsis = Ellipsis_default;
       const _component_i_ic_twotone_calendar_today = __unplugin_components_1;
       const _component_n_icon = NIcon;
       return !unref(props).isDailySongs ? (openBlock(), createElementBlock("div", {
@@ -113,7 +113,7 @@ const _sfc_main = /* @__PURE__ */ defineComponent({
           props.needDaily ? (openBlock(), createElementBlock("li", _hoisted_2, [
             createVNode(itemCard, { isDailySongs: true })
           ])) : createCommentVNode("", true),
-          (openBlock(true), createElementBlock(Fragment, null, renderList(_ctx.data, (item) => {
+          (openBlock(true), createElementBlock(Fragment, null, renderList(__props.data, (item) => {
             var _a;
             return openBlock(), createElementBlock("li", _hoisted_3, [
               createVNode(itemCard, {

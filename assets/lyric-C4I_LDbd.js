@@ -18,7 +18,7 @@ var __async = (__this, __arguments, generator) => {
     step((generator = generator.apply(__this, __arguments)).next());
   });
 };
-import { m as markRaw, aM as createElementBlock, aN as openBlock, aO as createBaseVNode, d as defineComponent, aU as useCssVars, r as ref, z as onMounted, aP as createVNode, aR as withCtx, aH as NIcon, u as unref, aW as MarqueePlus, b1 as createApp } from "./font-CKJR5mIm.js";
+import { m as markRaw, o as openBlock, c as createElementBlock, a as createBaseVNode, d as defineComponent, u as useCssVars, b as unref, r as ref, e as onMounted, f as createVNode, w as withCtx, N as NIcon, M as MarqueePlus, g as createApp } from "./font-CdyFGSr8.js";
 const _hoisted_1$2 = {
   viewBox: "0 0 24 24",
   width: "1.2em",
@@ -72,15 +72,15 @@ const _sfc_main = /* @__PURE__ */ defineComponent({
   __name: "lyricApp",
   setup(__props) {
     useCssVars((_ctx) => ({
-      "19d7edc9": !unref(isLocked) ? unref(mainColors)[0] + `80` : `transparent`,
-      "3f1c0edd": !unref(isLocked) ? unref(mainColors)[7] : `transparent`,
-      "1f1efd6b": unref(isLocked) ? `none` : `block`,
-      "2674c2fe": unref(mainColors)[7],
+      "v19d7edc9": !unref(isLocked) ? unref(mainColors)[0] + `80` : `transparent`,
+      "v3f1c0edd": !unref(isLocked) ? unref(mainColors)[7] : `transparent`,
+      "v1f1efd6b": unref(isLocked) ? `none` : `block`,
+      "v2674c2fe": unref(mainColors)[7],
       "b9211148": unref(displayCtrl) ? `flex` : `none`,
-      "0c67968c": unref(isLocked) ? unref(mainColors)[0] + `80` : `none`,
-      "7cd09c5a": unref(mainColors)[6] + `dd`,
-      "2674c3f6": unref(mainColors)[3],
-      "2674c434": unref(mainColors)[2]
+      "v0c67968c": unref(isLocked) ? unref(mainColors)[0] + `80` : `none`,
+      "v7cd09c5a": unref(mainColors)[6] + `dd`,
+      "v2674c3f6": unref(mainColors)[3],
+      "v2674c434": unref(mainColors)[2]
     }));
     let isLocked = ref(false);
     let needLockWhenMouseLeave = false;

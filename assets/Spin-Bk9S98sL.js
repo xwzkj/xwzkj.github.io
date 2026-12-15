@@ -1,5 +1,24 @@
-import { ao as derived, ah as c, ag as cB, al as cM, d as defineComponent, h, ai as Transition, ap as useConfig, aq as useTheme, c as computed, ay as createKey, ar as useThemeClass, r as ref, ad as watchEffect } from "./font-CKJR5mIm.js";
-import { ao as fadeInTransition, ap as NBaseLoading, aq as pxfy, e as useCompitable } from "./index-B7A6oDOs.js";
+var __defProp = Object.defineProperty;
+var __defProps = Object.defineProperties;
+var __getOwnPropDescs = Object.getOwnPropertyDescriptors;
+var __getOwnPropSymbols = Object.getOwnPropertySymbols;
+var __hasOwnProp = Object.prototype.hasOwnProperty;
+var __propIsEnum = Object.prototype.propertyIsEnumerable;
+var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
+var __spreadValues = (a, b) => {
+  for (var prop in b || (b = {}))
+    if (__hasOwnProp.call(b, prop))
+      __defNormalProp(a, prop, b[prop]);
+  if (__getOwnPropSymbols)
+    for (var prop of __getOwnPropSymbols(b)) {
+      if (__propIsEnum.call(b, prop))
+        __defNormalProp(a, prop, b[prop]);
+    }
+  return a;
+};
+var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
+import { $ as derived, a2 as c, a1 as cB, ag as cM, d as defineComponent, aq as useTheme, o as openBlock, c as createElementBlock, a as createBaseVNode, at as normalizeStyle, T as createBlock, f as createVNode, au as Transition, ar as useConfig, as as useThemeClass, ac as watchEffect, a0 as computed, r as ref, aA as createKey } from "./font-CdyFGSr8.js";
+import { ax as fadeInTransition, ay as exposedLoadingProps, n as normalizeVNode, e as normalizeClass$1, az as Loading_default, aA as pxfy, m as useCompitable } from "./index-DRSw_6hT.js";
 function self(vars) {
   const {
     opacityDisabled,
@@ -27,7 +46,7 @@ const spinLight = {
   common: derived,
   self
 };
-const style = c([c("@keyframes spin-rotate", `
+var index_cssr_default = c([c("@keyframes spin-rotate", `
  from {
  transform: rotate(0);
  }
@@ -75,11 +94,10 @@ const STROKE_WIDTH = {
   medium: 18,
   large: 16
 };
-const spinProps = Object.assign(Object.assign({}, useTheme.props), {
+const spinProps = __spreadProps(__spreadValues(__spreadProps(__spreadValues({}, useTheme.props), {
   contentClass: String,
   contentStyle: [Object, String],
   description: String,
-  stroke: String,
   size: {
     type: [String, Number],
     default: "medium"
@@ -88,7 +106,6 @@ const spinProps = Object.assign(Object.assign({}, useTheme.props), {
     type: Boolean,
     default: true
   },
-  strokeWidth: Number,
   rotate: {
     type: Boolean,
     default: true
@@ -101,8 +118,10 @@ const spinProps = Object.assign(Object.assign({}, useTheme.props), {
     default: void 0
   },
   delay: Number
+}), exposedLoadingProps), {
+  strokeWidth: Number
 });
-const __unplugin_components_0 = defineComponent({
+var Spin_default = defineComponent({
   name: "Spin",
   props: spinProps,
   slots: Object,
@@ -111,7 +130,7 @@ const __unplugin_components_0 = defineComponent({
       mergedClsPrefixRef,
       inlineThemeDisabled
     } = useConfig(props);
-    const themeRef = useTheme("Spin", "-spin", style, spinLight, props, mergedClsPrefixRef);
+    const themeRef = useTheme("Spin", "-spin", index_cssr_default, spinLight, props, mergedClsPrefixRef);
     const cssVarsRef = computed(() => {
       const {
         size: spinSize
@@ -127,11 +146,10 @@ const __unplugin_components_0 = defineComponent({
         color,
         textColor
       } = self2;
-      const size = typeof spinSize === "number" ? pxfy(spinSize) : self2[createKey("size", spinSize)];
       return {
         "--n-bezier": cubicBezierEaseInOut,
         "--n-opacity-spinning": opacitySpinning,
-        "--n-size": size,
+        "--n-size": typeof spinSize === "number" ? pxfy(spinSize) : self2[createKey("size", spinSize)],
         "--n-color": color,
         "--n-text-color": textColor
       };
@@ -176,49 +194,60 @@ const __unplugin_components_0 = defineComponent({
         return STROKE_WIDTH[typeof size === "number" ? "medium" : size];
       }),
       cssVars: inlineThemeDisabled ? void 0 : cssVarsRef,
-      themeClass: themeClassHandle === null || themeClassHandle === void 0 ? void 0 : themeClassHandle.themeClass,
-      onRender: themeClassHandle === null || themeClassHandle === void 0 ? void 0 : themeClassHandle.onRender
+      themeClass: themeClassHandle == null ? void 0 : themeClassHandle.themeClass,
+      onRender: themeClassHandle == null ? void 0 : themeClassHandle.onRender
     };
   },
   render() {
-    var _a, _b;
+    var _a;
     const {
       $slots,
       mergedClsPrefix,
       description
     } = this;
     const rotate = $slots.icon && this.rotate;
-    const descriptionNode = (description || $slots.description) && h("div", {
-      class: `${mergedClsPrefix}-spin-description`
-    }, description || ((_a = $slots.description) === null || _a === void 0 ? void 0 : _a.call($slots)));
-    const icon = $slots.icon ? h("div", {
-      class: [`${mergedClsPrefix}-spin-body`, this.themeClass]
-    }, h("div", {
-      class: [`${mergedClsPrefix}-spin`, rotate && `${mergedClsPrefix}-spin--rotate`],
-      style: $slots.default ? "" : this.cssVars
-    }, $slots.icon()), descriptionNode) : h("div", {
-      class: [`${mergedClsPrefix}-spin-body`, this.themeClass]
-    }, h(NBaseLoading, {
+    const descriptionNode = (description || $slots.description) && (openBlock(), createElementBlock("div", {
+      class: normalizeClass$1(`${mergedClsPrefix}-spin-description`)
+    }, [normalizeVNode(() => {
+      var _a2;
+      return description || ((_a2 = $slots.description) == null ? void 0 : _a2.call($slots));
+    })], 2));
+    const icon = $slots.icon ? (openBlock(), createElementBlock("div", {
+      key: 1,
+      class: normalizeClass$1([`${mergedClsPrefix}-spin-body`, this.themeClass])
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1([`${mergedClsPrefix}-spin`, rotate && `${mergedClsPrefix}-spin--rotate`]),
+      style: normalizeStyle($slots.default ? "" : this.cssVars)
+    }, [normalizeVNode(() => $slots.icon())], 6), normalizeVNode(() => descriptionNode)], 2)) : (openBlock(), createElementBlock("div", {
+      key: 2,
+      class: normalizeClass$1([`${mergedClsPrefix}-spin-body`, this.themeClass])
+    }, [(openBlock(), createBlock(Loading_default, {
       clsPrefix: mergedClsPrefix,
-      style: $slots.default ? "" : this.cssVars,
+      style: normalizeStyle($slots.default ? "" : this.cssVars),
       stroke: this.stroke,
       "stroke-width": this.mergedStrokeWidth,
-      class: `${mergedClsPrefix}-spin`
-    }), descriptionNode);
-    (_b = this.onRender) === null || _b === void 0 ? void 0 : _b.call(this);
-    return $slots.default ? h("div", {
-      class: [`${mergedClsPrefix}-spin-container`, this.themeClass],
-      style: this.cssVars
-    }, h("div", {
-      class: [`${mergedClsPrefix}-spin-content`, this.active && `${mergedClsPrefix}-spin-content--spinning`, this.contentClass],
-      style: this.contentStyle
-    }, $slots), h(Transition, {
+      radius: this.radius,
+      scale: this.scale,
+      class: normalizeClass$1(`${mergedClsPrefix}-spin`)
+    }, null, 8, ["clsPrefix", "style", "stroke", "stroke-width", "radius", "scale", "class"])), normalizeVNode(() => descriptionNode)], 2));
+    (_a = this.onRender) == null ? void 0 : _a.call(this);
+    return $slots.default ? (openBlock(), createElementBlock("div", {
+      key: 3,
+      class: normalizeClass$1([`${mergedClsPrefix}-spin-container`, this.themeClass]),
+      style: normalizeStyle(this.cssVars)
+    }, [createBaseVNode("div", {
+      class: normalizeClass$1([`${mergedClsPrefix}-spin-content`, this.active && `${mergedClsPrefix}-spin-content--spinning`, this.contentClass]),
+      style: normalizeStyle(this.contentStyle)
+    }, [normalizeVNode(() => {
+      var _a2;
+      return (_a2 = $slots.default) == null ? void 0 : _a2.call($slots);
+    })], 6), createVNode(Transition, {
       name: "fade-in-transition"
     }, {
       default: () => this.active ? icon : null
-    })) : icon;
+    }, 1024)], 6)) : icon;
   }
 });
 export {
-  __unplugin_components_0 as _
+  Spin_default as S
 };

@@ -18,9 +18,9 @@ var __async = (__this, __arguments, generator) => {
     step((generator = generator.apply(__this, __arguments)).next());
   });
 };
-import { aj as __unplugin_components_0, ak as formatCount, al as commentFloor, q as error, am as emitter, an as commentNew, L as songDetail, X as parseArtist } from "./index-B7A6oDOs.js";
-import { m as markRaw, aM as createElementBlock, aN as openBlock, aO as createBaseVNode, d as defineComponent, r as ref, aT as createCommentVNode, aV as toDisplayString, aP as createVNode, aH as NIcon, aR as withCtx, u as unref, F as createTextVNode, G as Fragment, aX as renderList, aS as createBlock, w as watch, z as onMounted } from "./font-CKJR5mIm.js";
-import { _ as __unplugin_components_0$1 } from "./Spin-BYpztTF1.js";
+import { S as Spin_default } from "./Spin-Bk9S98sL.js";
+import { as as __unplugin_components_0, at as formatCount, au as commentFloor, x as error, av as emitter, aw as commentNew, T as songDetail, a2 as parseArtist } from "./index-DRSw_6hT.js";
+import { m as markRaw, o as openBlock, c as createElementBlock, a as createBaseVNode, d as defineComponent, aX as toDisplayString, f as createVNode, N as NIcon, w as withCtx, b as unref, aW as createCommentVNode, aa as createTextVNode, V as Fragment, aY as renderList, T as createBlock, r as ref, a7 as watch, e as onMounted } from "./font-CdyFGSr8.js";
 const _hoisted_1$2 = {
   viewBox: "0 0 24 24",
   width: "1.2em",
@@ -106,19 +106,19 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
           createBaseVNode("div", _hoisted_3$1, [
             createBaseVNode("img", {
               class: "avatar size-2.2rem mr-0.5rem rounded-25% border-1px border-#e0e0e0 border-solid",
-              src: _ctx.item.user.avatarUrl,
+              src: __props.item.user.avatarUrl,
               crossorigin: "anonymous"
             }, null, 8, _hoisted_4$1),
-            createBaseVNode("div", _hoisted_5$1, toDisplayString(_ctx.item.user.nickname), 1)
+            createBaseVNode("div", _hoisted_5$1, toDisplayString(__props.item.user.nickname), 1)
           ]),
           createBaseVNode("div", _hoisted_6$1, [
-            createBaseVNode("div", _hoisted_7$1, toDisplayString(_ctx.item.timeStr), 1),
+            createBaseVNode("div", _hoisted_7$1, toDisplayString(__props.item.timeStr), 1),
             createBaseVNode("div", _hoisted_8$1, [
-              !_ctx.isFloor ? (openBlock(), createElementBlock("div", {
+              !__props.isFloor ? (openBlock(), createElementBlock("div", {
                 key: 0,
                 class: "reply flex items-center mr-0.5rem",
                 cursor: "pointer",
-                onClick: _cache[0] || (_cache[0] = ($event) => openFloor(_ctx.item.commentId))
+                onClick: _cache[0] || (_cache[0] = ($event) => openFloor(__props.item.commentId))
               }, [
                 createVNode(_component_n_icon, { size: "1.5rem" }, {
                   default: withCtx(() => [
@@ -126,7 +126,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
                   ]),
                   _: 1
                 }),
-                createBaseVNode("div", _hoisted_9, toDisplayString(unref(formatCount$1)(_ctx.item.replyCount)), 1)
+                createBaseVNode("div", _hoisted_9, toDisplayString(unref(formatCount$1)(__props.item.replyCount)), 1)
               ])) : createCommentVNode("", true),
               createBaseVNode("div", _hoisted_10, [
                 createVNode(_component_n_icon, { size: "1.5rem" }, {
@@ -135,23 +135,23 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
                   ]),
                   _: 1
                 }),
-                createBaseVNode("div", _hoisted_11, toDisplayString(unref(formatCount$1)(_ctx.item.likedCount)), 1)
+                createBaseVNode("div", _hoisted_11, toDisplayString(unref(formatCount$1)(__props.item.likedCount)), 1)
               ])
             ])
           ])
         ]),
         createBaseVNode("div", _hoisted_12, [
-          _ctx.isFloor && _ctx.replyTo ? (openBlock(), createElementBlock("span", _hoisted_13, "回复 @" + toDisplayString((_a = _ctx.item.beReplied) == null ? void 0 : _a[0].user.nickname), 1)) : createCommentVNode("", true),
-          createTextVNode(" " + toDisplayString(_ctx.item.content), 1)
+          __props.isFloor && __props.replyTo ? (openBlock(), createElementBlock("span", _hoisted_13, "回复 @" + toDisplayString((_a = __props.item.beReplied) == null ? void 0 : _a[0].user.nickname), 1)) : createCommentVNode("", true),
+          createTextVNode(" " + toDisplayString(__props.item.content), 1)
         ]),
-        !_ctx.isFloor && unref(replyData) ? (openBlock(), createElementBlock("div", _hoisted_14, [
+        !__props.isFloor && unref(replyData) ? (openBlock(), createElementBlock("div", _hoisted_14, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(unref(replyData), (i) => {
             var _a2, _b;
             return openBlock(), createBlock(_sfc_main$1, {
               item: i,
-              songId: _ctx.songId,
+              songId: __props.songId,
               isFloor: true,
-              replyTo: ((_a2 = i.beReplied) == null ? void 0 : _a2[0].beRepliedCommentId) != _ctx.item.commentId ? (_b = i.beReplied) == null ? void 0 : _b[0] : false
+              replyTo: ((_a2 = i.beReplied) == null ? void 0 : _a2[0].beRepliedCommentId) != __props.item.commentId ? (_b = i.beReplied) == null ? void 0 : _b[0] : false
             }, null, 8, ["item", "songId", "replyTo"]);
           }), 256))
         ])) : createCommentVNode("", true)
@@ -217,7 +217,7 @@ const _sfc_main = /* @__PURE__ */ defineComponent({
     }
     return (_ctx, _cache) => {
       var _a, _b, _c, _d, _e, _f, _g;
-      const _component_n_spin = __unplugin_components_0$1;
+      const _component_n_spin = Spin_default;
       return openBlock(), createElementBlock("div", null, [
         _cache[0] || (_cache[0] = createBaseVNode("div", { class: "comment-title text-1.5rem mb-1rem" }, "歌曲评论", -1)),
         unref(data) ? (openBlock(), createElementBlock("div", _hoisted_1, [

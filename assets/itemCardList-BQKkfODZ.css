@@ -6,7 +6,7 @@
     padding: 0;
     cursor: pointer;
     box-shadow: 0 0 0.2rem lightgray;
-    background-color: var(--03dbbeaf);
+    background-color: var(--v03dbbeaf);
     border-radius: 1rem;
     overflow: hidden;
 }

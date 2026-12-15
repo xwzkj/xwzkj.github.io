@@ -70,20 +70,20 @@ ul[data-v-efb69968] {
     margin: 0.5rem;
     border-radius: 0.5rem;
     cursor: pointer;
-    box-shadow: 0 0 2px var(--60b674d8);
+    box-shadow: 0 0 2px var(--v60b674d8);
     display: flex;
-    background-color: var(--7e926fa7);
+    background-color: var(--v7e926fa7);
 }
 .playinglist-item.playinglist-item-current[data-v-efb69968] {
     padding: calc(0.5rem - 2px);
-    border: 2px solid var(--60b649fa);
-    background-color: var(--12d782bd);
+    border: 2px solid var(--v60b649fa);
+    background-color: var(--v12d782bd);
 }
 .playinglist-img[data-v-efb69968] {
     height: 2.5rem;
     width: 2.5rem;
     border-radius: 0.5rem;
-    box-shadow: 0 0 0.2rem var(--60b674d8);
+    box-shadow: 0 0 0.2rem var(--v60b674d8);
     margin-right: 0.5rem;
 }
 .text[data-v-efb69968] {
@@ -135,7 +135,7 @@ ul[data-v-efb69968] {
   width: 100%;
   top: 0;
   left: 0;
-  background-color: var(--644873bb);
+  background-color: var(--v644873bb);
 }
 
 /************************歌词部分**********************************************************************/
@@ -324,7 +324,7 @@ ul[data-v-58277894] {
 .ctrl-outer[data-v-86679578] {
     position: fixed;
     z-index: 1;
-    top: calc(var(--vh, 1vh) * 100 - var(--70141896));
+    top: calc(var(--vh, 1vh) * 100 - var(--v70141896));
     width: 100%;
     height: calc(var(--vh, 1vh) * 100);
     overflow: hidden;
@@ -430,7 +430,7 @@ right---------------------------------------------------------
 .ctrl-playinglist[data-v-86679578] {
     margin-top: 1rem;
     width: 100%;
-    height: calc(var(--vh, 1vh) * 100 - var(--70141896));
+    height: calc(var(--vh, 1vh) * 100 - var(--v70141896));
     flex: 1;
 }
 
@@ -508,19 +508,19 @@ right---------------------------------------------------------
 
 .app,
 .bg {
-  background-color: var(--60c13a27);
+  background-color: var(--v60c13a27);
 }
 * {
-  --color-0: var(--60c13a27);
-  --color-1: var(--60c13a46);
-  --color-2: var(--60c13a65);
-  --color-3: var(--60c13a84);
-  --color-4: var(--60c13aa3);
-  --color-5: var(--60c13ac2);
-  --color-6: var(--60c13ae1);
-  --color-7: var(--60c13b00);
-  --color-8: var(--60c13b1f);
-  --color-9: var(--60c13b3e);
+  --color-0: var(--v60c13a27);
+  --color-1: var(--v60c13a46);
+  --color-2: var(--v60c13a65);
+  --color-3: var(--v60c13a84);
+  --color-4: var(--v60c13aa3);
+  --color-5: var(--v60c13ac2);
+  --color-6: var(--v60c13ae1);
+  --color-7: var(--v60c13b00);
+  --color-8: var(--v60c13b1f);
+  --color-9: var(--v60c13b3e);
 }
 .icon,
 .n-icon {
